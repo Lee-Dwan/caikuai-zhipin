@@ -1,24 +1,24 @@
 # 采集报告
 
-- 采集时间：2026-11-28T08:50:57+08:00（北京时间）
+- 采集时间：2026-11-29T08:40:16+08:00（北京时间）
 - 成功率：10/11（90.9%）
-- 在招岗位：1223 条；覆盖事务所：11 家；今日新增：2
+- 在招岗位：1221 条；覆盖事务所：11 家；今日新增：0
 
 ## 各数据源
 
 | 事务所 | 状态 | 条数 | 耗时(s) | 说明 |
 | --- | --- | --- | --- | --- |
-| 立信 | 成功 | 178 | 2.6 | - |
-| 大华 | 成功 | 66 | 1.8 | - |
-| 大信 | 成功 | 52 | 1.6 | - |
-| 安永 | 成功 | 81 | 84.3 | - |
+| 立信 | 成功 | 178 | 2.3 | - |
+| 大华 | 成功 | 66 | 1.4 | - |
+| 大信 | 成功 | 52 | 1.4 | - |
+| 安永 | 成功 | 81 | 98.3 | - |
 | 致同 | 成功 | 88 | 1.7 | - |
-| 容诚 | 失败 | 0 | 160.5 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x76f0fefbf9b0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
-| 信永中和 | 成功 | 219 | 106.6 | - |
-| 天健 | 成功 | 94 | 1.6 | - |
-| 天职国际 | 成功 | 320 | 5.6 | - |
-| 中汇 | 成功 | 77 | 1.6 | - |
-| 中审众环 | 成功 | 22 | 2.1 | - |
+| 容诚 | 失败 | 0 | 158.9 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7f5647e14e60>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
+| 信永中和 | 成功 | 219 | 98.5 | - |
+| 天健 | 成功 | 94 | 1.3 | - |
+| 天职国际 | 成功 | 320 | 2.9 | - |
+| 中汇 | 成功 | 77 | 1.3 | - |
+| 中审众环 | 成功 | 22 | 1.2 | - |
 
 ## 未纳入自动采集
 
