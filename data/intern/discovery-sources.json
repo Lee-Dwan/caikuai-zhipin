@@ -6,7 +6,7 @@
   "url": "https://www.ncss.cn/",
   "note": "实习岗位公开搜索接口存在反爬校验，需人工核验",
   "status": "reachable",
-  "last_check": "2026-11-29T01:12:57+08:00",
+  "last_check": "2026-11-30T10:11:36+08:00",
   "last_note": 200
  },
  {
@@ -16,7 +16,7 @@
   "url": "https://www.cicpa.org.cn/",
   "note": "注协官网/各地注协实习信息，需逐站核验",
   "status": "reachable",
-  "last_check": "2026-11-29T01:12:57+08:00",
+  "last_check": "2026-11-30T10:11:38+08:00",
   "last_note": 200
  },
  {
@@ -26,7 +26,7 @@
   "url": "https://www.cctaa.cn/",
   "note": "税务师事务所实习信息，需逐站核验",
   "status": "reachable",
-  "last_check": "2026-11-29T01:12:58+08:00",
+  "last_check": "2026-11-30T10:11:40+08:00",
   "last_note": 200
  },
  {
@@ -35,9 +35,9 @@
   "category": "行业协会",
   "url": "https://www.cas.org.cn/",
   "note": "资产评估机构实习信息，需逐站核验",
-  "status": "reachable",
-  "last_check": "2026-11-29T01:12:58+08:00",
-  "last_note": 200
+  "status": "http_405",
+  "last_check": "2026-11-30T10:11:41+08:00",
+  "last_note": 405
  },
  {
   "id": "shanghai-cicpa",
@@ -46,7 +46,7 @@
   "url": "https://www.shcpa.org.cn/",
   "note": "地方注协实习/招聘信息，需逐站核验",
   "status": "reachable",
-  "last_check": "2026-11-29T01:12:59+08:00",
+  "last_check": "2026-11-30T10:11:43+08:00",
   "last_note": 200
  },
  {
@@ -55,9 +55,9 @@
   "category": "地方注协",
   "url": "http://www.jscpa.org.cn/",
   "note": "地方注协实习/招聘信息，需逐站核验",
-  "status": "http_502",
-  "last_check": "2026-11-29T01:12:59+08:00",
-  "last_note": 502
+  "status": "error",
+  "last_check": "2026-11-30T10:11:46+08:00",
+  "last_note": "ConnectionError"
  },
  {
   "id": "guangdong-cicpa",
@@ -66,7 +66,7 @@
   "url": "http://www.gdicpa.org.cn/",
   "note": "地方注协实习/招聘信息，需逐站核验",
   "status": "reachable",
-  "last_check": "2026-11-29T01:12:59+08:00",
+  "last_check": "2026-11-30T10:11:50+08:00",
   "last_note": 200
  }
 ]
