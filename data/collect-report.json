@@ -1,13 +1,13 @@
 {
- "at": "2026-12-06T08:42:47+08:00",
+ "at": "2026-12-07T08:42:30+08:00",
  "attempted": 11,
  "succeeded": 10,
  "success_rate": 90.9,
  "stats": {
-  "new": 0,
+  "new": 1,
   "updated": 0,
   "unchanged": 1200,
-  "closed": 1,
+  "closed": 0,
   "reopened": 0
  },
  "results": [
@@ -19,7 +19,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 2.5
+   "duration": 1.6
   },
   {
    "firm_id": "dahua",
@@ -29,7 +29,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.7
+   "duration": 1.3
   },
   {
    "firm_id": "daxin",
@@ -39,17 +39,17 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.7
+   "duration": 1.5
   },
   {
    "firm_id": "ey",
    "firm_name": "安永",
    "ok": true,
-   "count": 77,
+   "count": 78,
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 73.1
+   "duration": 84.2
   },
   {
    "firm_id": "grantthornton",
@@ -59,17 +59,17 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.6
+   "duration": 1.5
   },
   {
    "firm_id": "rongcheng",
    "firm_name": "容诚",
    "ok": false,
    "count": 0,
-   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x731da352f860>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
+   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x77ffacc60380>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
    "pages": 0,
    "note": "",
-   "duration": 159.8
+   "duration": 162.4
   },
   {
    "firm_id": "shinewing",
@@ -79,7 +79,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 108.8
+   "duration": 100.1
   },
   {
    "firm_id": "tianjian",
@@ -89,7 +89,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.7
+   "duration": 1.5
   },
   {
    "firm_id": "tzcpa",
@@ -99,7 +99,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 5.9
+   "duration": 5.6
   },
   {
    "firm_id": "zhcpa",
@@ -109,7 +109,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.6
+   "duration": 1.4
   },
   {
    "firm_id": "zszh",
@@ -119,7 +119,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 2.2
+   "duration": 1.9
   }
  ]
 }
