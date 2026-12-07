@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T10:11:34+08:00",
+ "at": "2026-12-07T10:07:45+08:00",
  "total": 7,
  "reachable_with_social": 3,
  "reachable": 0,
@@ -12,8 +12,8 @@
    "category": "国企/央企",
    "url": "https://www.iguopin.com/",
    "status": "reachable_with_social",
-   "checked_at": "2026-11-30T10:11:29+08:00",
-   "duration": 0.7,
+   "checked_at": "2026-12-07T10:07:40+08:00",
+   "duration": 0.8,
    "error": ""
   },
   {
@@ -22,8 +22,8 @@
    "category": "国企/上市公司",
    "url": "https://www.ciiczhaopin.com/",
    "status": "reachable_with_social",
-   "checked_at": "2026-11-30T10:11:30+08:00",
-   "duration": 1.6,
+   "checked_at": "2026-12-07T10:07:41+08:00",
+   "duration": 1.4,
    "error": ""
   },
   {
@@ -32,8 +32,8 @@
    "category": "会计师事务所",
    "url": "https://www.gdhxcpa.com.cn/",
    "status": "blocked",
-   "checked_at": "2026-11-30T10:11:31+08:00",
-   "duration": 0.2,
+   "checked_at": "2026-12-07T10:07:41+08:00",
+   "duration": 0.3,
    "error": "ConnectionError: HTTPSConnectionPool(host='www.gdhxcpa.com.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.gdhxcpa.com.cn', port=443): Failed to resolve 'www.gdhxcpa.com.cn' ([Errno -2] Name or service not known)\"))"
   },
   {
@@ -42,8 +42,8 @@
    "category": "会计师事务所",
    "url": "https://www.xigema.com/",
    "status": "reachable_with_social",
-   "checked_at": "2026-11-30T10:11:32+08:00",
-   "duration": 1.6,
+   "checked_at": "2026-12-07T10:07:43+08:00",
+   "duration": 1.8,
    "error": ""
   },
   {
@@ -52,7 +52,7 @@
    "category": "会计师事务所",
    "url": "https://www.zqftcpa.com/",
    "status": "blocked",
-   "checked_at": "2026-11-30T10:11:32+08:00",
+   "checked_at": "2026-12-07T10:07:43+08:00",
    "duration": 0.0,
    "error": "ConnectionError: HTTPSConnectionPool(host='www.zqftcpa.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.zqftcpa.com', port=443): Failed to resolve 'www.zqftcpa.com' ([Errno -2] Name or service not known)\"))"
   },
@@ -62,8 +62,8 @@
    "category": "税务师事务所",
    "url": "https://www.jzlx.com.cn/",
    "status": "blocked",
-   "checked_at": "2026-11-30T10:11:34+08:00",
-   "duration": 1.7,
+   "checked_at": "2026-12-07T10:07:45+08:00",
+   "duration": 1.6,
    "error": "SSLError: HTTPSConnectionPool(host='www.jzlx.com.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
   },
   {
@@ -72,8 +72,8 @@
    "category": "税务师事务所",
    "url": "https://www.zryh.com.cn/",
    "status": "blocked",
-   "checked_at": "2026-11-30T10:11:34+08:00",
-   "duration": 0.4,
+   "checked_at": "2026-12-07T10:07:45+08:00",
+   "duration": 0.3,
    "error": "HTTP 403"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-30T10:11:34+08:00",
+ "updated_at": "2026-12-07T10:07:45+08:00",
  "note": "每周自动发现候选招聘来源；status 为 pending 表示待人工验证，verified 表示已接入采集器，blocked/only_campus/no_public 为不符合条件。新来源必须经过验证后才可新增采集器上线。",
  "sources": [
   {
@@ -10,7 +10,7 @@
    "url": "https://www.iguopin.com/",
    "status": "reachable_with_social",
    "note": "官方央企国企招聘平台，覆盖财务、审计、税务岗位",
-   "last_check": "2026-11-30T10:11:29+08:00",
+   "last_check": "2026-12-07T10:07:40+08:00",
    "last_note": "reachable_with_social"
   },
   {
@@ -20,7 +20,7 @@
    "url": "https://www.ciiczhaopin.com/",
    "status": "reachable_with_social",
    "note": "中智旗下招聘平台，含财务审计岗位",
-   "last_check": "2026-11-30T10:11:30+08:00",
+   "last_check": "2026-12-07T10:07:41+08:00",
    "last_note": "reachable_with_social"
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.gdhxcpa.com.cn/",
    "status": "blocked",
    "note": "区域性大型事务所，社招入口待验证",
-   "last_check": "2026-11-30T10:11:31+08:00",
+   "last_check": "2026-12-07T10:07:41+08:00",
    "last_note": "ConnectionError: HTTPSConnectionPool(host='www.gdhxcpa.com.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.gdhxcpa.com.cn', port=443): Failed to resolve 'www.gdhxcpa.com.cn' ([Errno -2] Name or service not known)\"))"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://www.xigema.com/",
    "status": "reachable_with_social",
    "note": "全国百强事务所，社招入口待验证",
-   "last_check": "2026-11-30T10:11:32+08:00",
+   "last_check": "2026-12-07T10:07:43+08:00",
    "last_note": "reachable_with_social"
   },
   {
@@ -50,7 +50,7 @@
    "url": "https://www.zqftcpa.com/",
    "status": "blocked",
    "note": "全国百强事务所，社招入口待验证",
-   "last_check": "2026-11-30T10:11:32+08:00",
+   "last_check": "2026-12-07T10:07:43+08:00",
    "last_note": "ConnectionError: HTTPSConnectionPool(host='www.zqftcpa.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.zqftcpa.com', port=443): Failed to resolve 'www.zqftcpa.com' ([Errno -2] Name or service not known)\"))"
   },
   {
@@ -60,7 +60,7 @@
    "url": "https://www.jzlx.com.cn/",
    "status": "blocked",
    "note": "税务师事务所，社招入口待验证",
-   "last_check": "2026-11-30T10:11:34+08:00",
+   "last_check": "2026-12-07T10:07:45+08:00",
    "last_note": "SSLError: HTTPSConnectionPool(host='www.jzlx.com.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
   },
   {
@@ -70,7 +70,7 @@
    "url": "https://www.zryh.com.cn/",
    "status": "blocked",
    "note": "税务师事务所，社招入口待验证",
-   "last_check": "2026-11-30T10:11:34+08:00",
+   "last_check": "2026-12-07T10:07:45+08:00",
    "last_note": "HTTP 403"
   }
  ]
