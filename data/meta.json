@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-07T08:42:30+08:00",
- "active_jobs": 1225,
+ "generated_at": "2026-12-08T08:51:53+08:00",
+ "active_jobs": 1228,
  "firm_count": 11,
- "today_new": 1,
+ "today_new": 3,
  "covered_firms": [
-  "大信",
-  "天职国际",
   "中汇",
-  "立信",
-  "天健",
-  "安永",
-  "容诚",
+  "天职国际",
   "信永中和",
+  "大信",
   "中审众环",
+  "致同",
+  "安永",
   "大华",
-  "致同"
+  "容诚",
+  "立信",
+  "天健"
  ],
  "no_public_jobs": [],
  "failed_firms": [
   {
    "firm_id": "rongcheng",
    "name": "容诚",
-   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x77ffacc60380>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))"
+   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7ab5cc256d50>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))"
   }
  ],
  "firms_status": [
@@ -32,8 +32,8 @@
    "count": 25,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 1.9
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 1.7
   },
   {
    "firm_id": "zhcpa",
@@ -42,28 +42,28 @@
    "count": 78,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 1.4
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 1.7
   },
   {
    "firm_id": "shinewing",
    "name": "信永中和",
    "status": "ok",
-   "count": 220,
+   "count": 221,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 100.1
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 107.4
   },
   {
    "firm_id": "daxin",
    "name": "大信",
    "status": "ok",
-   "count": 52,
+   "count": 53,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 1.5
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 1.9
   },
   {
    "firm_id": "dahua",
@@ -72,8 +72,8 @@
    "count": 66,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 1.3
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 1.5
   },
   {
    "firm_id": "tianjian",
@@ -82,18 +82,18 @@
    "count": 93,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 1.5
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 1.9
   },
   {
    "firm_id": "tzcpa",
    "name": "天职国际",
    "status": "ok",
-   "count": 320,
+   "count": 321,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 5.6
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 4.8
   },
   {
    "firm_id": "tianheng",
@@ -102,7 +102,7 @@
    "count": 0,
    "error": "",
    "note": "官网 join-us 栏目仅有校园招聘信息，暂无公开社招岗位",
-   "at": "2026-12-07T08:42:30+08:00"
+   "at": "2026-12-08T08:51:53+08:00"
   },
   {
    "firm_id": "ey",
@@ -111,18 +111,18 @@
    "count": 78,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 84.2
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 80.0
   },
   {
    "firm_id": "rongcheng",
    "name": "容诚",
    "status": "failed",
    "count": 0,
-   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x77ffacc60380>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
+   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7ab5cc256d50>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 162.4
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 158.8
   },
   {
    "firm_id": "deloitte",
@@ -131,7 +131,7 @@
    "count": 0,
    "error": "",
    "note": "官方招聘门户为 SuccessFactors/wecruit，需登录交互，未开放公开岗位列表接口",
-   "at": "2026-12-07T08:42:30+08:00"
+   "at": "2026-12-08T08:51:53+08:00"
   },
   {
    "firm_id": "pwc",
@@ -140,7 +140,7 @@
    "count": 0,
    "error": "",
    "note": "官网(Workday)存在频率限制，CX 接口持续返回 429，无法稳定自动采集；仅保留官网入口",
-   "at": "2026-12-07T08:42:30+08:00"
+   "at": "2026-12-08T08:51:53+08:00"
   },
   {
    "firm_id": "kpmg",
@@ -149,27 +149,27 @@
    "count": 0,
    "error": "",
    "note": "官网招聘页无岗位列表与公开接口（job-search 页面 404）",
-   "at": "2026-12-07T08:42:30+08:00"
+   "at": "2026-12-08T08:51:53+08:00"
   },
   {
    "firm_id": "bdo",
    "name": "立信",
    "status": "ok",
-   "count": 181,
+   "count": 180,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 1.6
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 2.6
   },
   {
    "firm_id": "grantthornton",
    "name": "致同",
    "status": "ok",
-   "count": 88,
+   "count": 81,
    "error": "",
    "note": "",
-   "at": "2026-12-07T08:42:30+08:00",
-   "duration": 1.5
+   "at": "2026-12-08T08:51:53+08:00",
+   "duration": 1.7
   },
   {
    "firm_id": "suyajc",
@@ -178,7 +178,7 @@
    "count": 0,
    "error": "",
    "note": "官网仅有招聘简介与邮箱投递方式，无结构化岗位列表",
-   "at": "2026-12-07T08:42:30+08:00"
+   "at": "2026-12-08T08:51:53+08:00"
   }
  ],
  "baseline_at": "2026-11-27",
@@ -187,6 +187,6 @@
   "attempted": 11,
   "succeeded": 10,
   "success_rate": 90.9,
-  "at": "2026-12-07T08:42:30+08:00"
+  "at": "2026-12-08T08:51:53+08:00"
  }
 }

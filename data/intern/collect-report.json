@@ -1,21 +1,21 @@
 {
- "at": "2026-12-07T08:44:07+08:00",
+ "at": "2026-12-08T08:53:34+08:00",
  "attempted": 9,
  "succeeded": 9,
  "success_rate": 100.0,
  "stats": {
-  "new": 0,
-  "updated": 0,
-  "unchanged": 246,
+  "new": 3,
+  "updated": 1,
+  "unchanged": 247,
   "closed": 0,
-  "reopened": 0
+  "reopened": 2
  },
  "results": [
   {
    "firm_id": "bdo",
    "firm_name": "立信",
    "ok": true,
-   "count": 24,
+   "count": 26,
    "error": ""
   },
   {
@@ -50,7 +50,7 @@
    "firm_id": "tianjian",
    "firm_name": "天健",
    "ok": true,
-   "count": 20,
+   "count": 23,
    "error": ""
   },
   {
