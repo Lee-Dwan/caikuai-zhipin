@@ -1,14 +1,14 @@
 {
- "at": "2026-12-08T08:53:34+08:00",
+ "at": "2026-12-09T08:59:35+08:00",
  "attempted": 9,
  "succeeded": 9,
  "success_rate": 100.0,
  "stats": {
-  "new": 3,
-  "updated": 1,
-  "unchanged": 247,
+  "new": 4,
+  "updated": 4,
+  "unchanged": 246,
   "closed": 0,
-  "reopened": 2
+  "reopened": 0
  },
  "results": [
   {
@@ -36,7 +36,7 @@
    "firm_id": "grantthornton",
    "firm_name": "致同",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": ""
   },
   {
@@ -50,14 +50,14 @@
    "firm_id": "tianjian",
    "firm_name": "天健",
    "ok": true,
-   "count": 23,
+   "count": 24,
    "error": ""
   },
   {
    "firm_id": "tzcpa",
    "firm_name": "天职国际",
    "ok": true,
-   "count": 53,
+   "count": 54,
    "error": ""
   },
   {
