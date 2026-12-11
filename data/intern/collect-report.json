@@ -1,12 +1,12 @@
 {
- "at": "2026-12-10T09:11:54+08:00",
+ "at": "2026-12-11T09:04:52+08:00",
  "attempted": 9,
  "succeeded": 9,
  "success_rate": 100.0,
  "stats": {
   "new": 0,
-  "updated": 2,
-  "unchanged": 251,
+  "updated": 0,
+  "unchanged": 252,
   "closed": 1,
   "reopened": 0
  },
@@ -15,7 +15,7 @@
    "firm_id": "bdo",
    "firm_name": "立信",
    "ok": true,
-   "count": 26,
+   "count": 25,
    "error": ""
   },
   {
