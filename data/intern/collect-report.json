@@ -1,21 +1,21 @@
 {
- "at": "2026-12-14T09:10:23+08:00",
+ "at": "2026-12-16T01:38:24+08:00",
  "attempted": 9,
  "succeeded": 8,
  "success_rate": 88.9,
  "stats": {
-  "new": 1,
+  "new": 2,
   "updated": 0,
-  "unchanged": 214,
+  "unchanged": 213,
   "closed": 0,
-  "reopened": 0
+  "reopened": 1
  },
  "results": [
   {
    "firm_id": "bdo",
    "firm_name": "立信",
    "ok": true,
-   "count": 25,
+   "count": 23,
    "error": ""
   },
   {
@@ -50,7 +50,7 @@
    "firm_id": "tianjian",
    "firm_name": "天健",
    "ok": true,
-   "count": 25,
+   "count": 27,
    "error": ""
   },
   {
@@ -72,7 +72,7 @@
    "firm_name": "中审众环",
    "ok": false,
    "count": 0,
-   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x749a1c55c290>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))"
+   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x758fb735c800>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))"
   }
  ]
 }

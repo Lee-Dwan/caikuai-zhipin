@@ -1,24 +1,24 @@
 # 采集报告
 
-- 采集时间：2026-12-14T09:07:14+08:00（北京时间）
+- 采集时间：2026-12-16T01:35:21+08:00（北京时间）
 - 成功率：9/11（81.8%）
-- 在招岗位：1230 条；覆盖事务所：11 家；今日新增：0
+- 在招岗位：1234 条；覆盖事务所：11 家；今日新增：4
 
 ## 各数据源
 
 | 事务所 | 状态 | 条数 | 耗时(s) | 说明 |
 | --- | --- | --- | --- | --- |
-| 立信 | 成功 | 182 | 2.5 | - |
-| 大华 | 成功 | 66 | 1.6 | - |
+| 立信 | 成功 | 181 | 2.9 | - |
+| 大华 | 成功 | 66 | 2.2 | - |
 | 大信 | 成功 | 53 | 1.7 | - |
-| 安永 | 成功 | 83 | 111.1 | - |
-| 致同 | 成功 | 83 | 1.7 | - |
-| 容诚 | 失败 | 0 | 160.5 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x74b09147aae0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
-| 信永中和 | 成功 | 221 | 109.3 | - |
-| 天健 | 成功 | 93 | 3.4 | - |
-| 天职国际 | 成功 | 322 | 4.1 | - |
-| 中汇 | 成功 | 77 | 1.9 | - |
-| 中审众环 | 失败 | 0 | 84.4 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x74b0911547a0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)')) |
+| 安永 | 成功 | 67 | 64.3 | - |
+| 致同 | 成功 | 85 | 1.7 | - |
+| 容诚 | 失败 | 0 | 159.4 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7672d62526c0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
+| 信永中和 | 成功 | 221 | 106.8 | - |
+| 天健 | 成功 | 94 | 2.5 | - |
+| 天职国际 | 成功 | 322 | 5.8 | - |
+| 中汇 | 成功 | 77 | 1.6 | - |
+| 中审众环 | 失败 | 0 | 84.0 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7672d6437350>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)')) |
 
 ## 未纳入自动采集
 
