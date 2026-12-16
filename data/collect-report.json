@@ -1,13 +1,13 @@
 {
- "at": "2026-12-16T01:35:21+08:00",
+ "at": "2026-12-16T18:37:19+08:00",
  "attempted": 11,
  "succeeded": 9,
  "success_rate": 81.8,
  "stats": {
-  "new": 4,
+  "new": 0,
   "updated": 0,
-  "unchanged": 1162,
-  "closed": 0,
+  "unchanged": 1164,
+  "closed": 19,
   "reopened": 0
  },
  "results": [
@@ -19,7 +19,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 2.9
+   "duration": 2.4
   },
   {
    "firm_id": "dahua",
@@ -29,7 +29,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 2.2
+   "duration": 3.4
   },
   {
    "firm_id": "daxin",
@@ -39,7 +39,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.7
+   "duration": 1.5
   },
   {
    "firm_id": "ey",
@@ -49,7 +49,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 64.3
+   "duration": 71.6
   },
   {
    "firm_id": "grantthornton",
@@ -59,17 +59,17 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.7
+   "duration": 1.5
   },
   {
    "firm_id": "rongcheng",
    "firm_name": "容诚",
    "ok": false,
    "count": 0,
-   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7672d62526c0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
+   "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x777414782870>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
    "pages": 0,
    "note": "",
-   "duration": 159.4
+   "duration": 161.6
   },
   {
    "firm_id": "shinewing",
@@ -79,17 +79,17 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 106.8
+   "duration": 106.3
   },
   {
    "firm_id": "tianjian",
    "firm_name": "天健",
    "ok": true,
-   "count": 94,
+   "count": 92,
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 2.5
+   "duration": 1.7
   },
   {
    "firm_id": "tzcpa",
@@ -99,7 +99,7 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 5.8
+   "duration": 3.3
   },
   {
    "firm_id": "zhcpa",
@@ -109,17 +109,17 @@
    "error": "",
    "pages": 0,
    "note": "",
-   "duration": 1.6
+   "duration": 1.5
   },
   {
    "firm_id": "zszh",
    "firm_name": "中审众环",
    "ok": false,
    "count": 0,
-   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7672d6437350>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
+   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x777414ccd0d0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
    "pages": 0,
    "note": "",
-   "duration": 84.0
+   "duration": 83.8
   }
  ]
 }

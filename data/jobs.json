@@ -1,33 +1,33 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T01:35:21+08:00",
-  "active_jobs": 1234,
+  "generated_at": "2026-12-16T18:37:19+08:00",
+  "active_jobs": 1215,
   "firm_count": 11,
   "today_new": 4,
   "covered_firms": [
-   "中汇",
-   "天职国际",
-   "安永",
-   "立信",
-   "致同",
-   "容诚",
-   "中审众环",
-   "信永中和",
    "大华",
+   "安永",
+   "中审众环",
+   "天职国际",
    "天健",
-   "大信"
+   "中汇",
+   "容诚",
+   "信永中和",
+   "大信",
+   "立信",
+   "致同"
   ],
   "no_public_jobs": [],
   "failed_firms": [
    {
     "firm_id": "zszh",
     "name": "中审众环",
-    "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7672d6437350>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))"
+    "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x777414ccd0d0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))"
    },
    {
     "firm_id": "rongcheng",
     "name": "容诚",
-    "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7672d62526c0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))"
+    "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x777414782870>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))"
    }
   ],
   "firms_status": [
@@ -36,10 +36,10 @@
     "name": "中审众环",
     "status": "failed",
     "count": 0,
-    "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7672d6437350>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
+    "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x777414ccd0d0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 84.0
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 83.8
    },
    {
     "firm_id": "zhcpa",
@@ -48,8 +48,8 @@
     "count": 77,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 1.6
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 1.5
    },
    {
     "firm_id": "shinewing",
@@ -58,8 +58,8 @@
     "count": 221,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 106.8
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 106.3
    },
    {
     "firm_id": "daxin",
@@ -68,8 +68,8 @@
     "count": 53,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 1.7
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 1.5
    },
    {
     "firm_id": "dahua",
@@ -78,18 +78,18 @@
     "count": 66,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 2.2
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 3.4
    },
    {
     "firm_id": "tianjian",
     "name": "天健",
     "status": "ok",
-    "count": 94,
+    "count": 92,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 2.5
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 1.7
    },
    {
     "firm_id": "tzcpa",
@@ -98,8 +98,8 @@
     "count": 322,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 5.8
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 3.3
    },
    {
     "firm_id": "tianheng",
@@ -108,7 +108,7 @@
     "count": 0,
     "error": "",
     "note": "官网 join-us 栏目仅有校园招聘信息，暂无公开社招岗位",
-    "at": "2026-12-16T01:35:21+08:00"
+    "at": "2026-12-16T18:37:19+08:00"
    },
    {
     "firm_id": "ey",
@@ -117,18 +117,18 @@
     "count": 67,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 64.3
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 71.6
    },
    {
     "firm_id": "rongcheng",
     "name": "容诚",
     "status": "failed",
     "count": 0,
-    "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7672d62526c0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
+    "error": "RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x777414782870>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)'))",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 159.4
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 161.6
    },
    {
     "firm_id": "deloitte",
@@ -137,7 +137,7 @@
     "count": 0,
     "error": "",
     "note": "官方招聘门户为 SuccessFactors/wecruit，需登录交互，未开放公开岗位列表接口",
-    "at": "2026-12-16T01:35:21+08:00"
+    "at": "2026-12-16T18:37:19+08:00"
    },
    {
     "firm_id": "pwc",
@@ -146,7 +146,7 @@
     "count": 0,
     "error": "",
     "note": "官网(Workday)存在频率限制，CX 接口持续返回 429，无法稳定自动采集；仅保留官网入口",
-    "at": "2026-12-16T01:35:21+08:00"
+    "at": "2026-12-16T18:37:19+08:00"
    },
    {
     "firm_id": "kpmg",
@@ -155,7 +155,7 @@
     "count": 0,
     "error": "",
     "note": "官网招聘页无岗位列表与公开接口（job-search 页面 404）",
-    "at": "2026-12-16T01:35:21+08:00"
+    "at": "2026-12-16T18:37:19+08:00"
    },
    {
     "firm_id": "bdo",
@@ -164,8 +164,8 @@
     "count": 181,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 2.9
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 2.4
    },
    {
     "firm_id": "grantthornton",
@@ -174,8 +174,8 @@
     "count": 85,
     "error": "",
     "note": "",
-    "at": "2026-12-16T01:35:21+08:00",
-    "duration": 1.7
+    "at": "2026-12-16T18:37:19+08:00",
+    "duration": 1.5
    },
    {
     "firm_id": "suyajc",
@@ -184,7 +184,7 @@
     "count": 0,
     "error": "",
     "note": "官网仅有招聘简介与邮箱投递方式，无结构化岗位列表",
-    "at": "2026-12-16T01:35:21+08:00"
+    "at": "2026-12-16T18:37:19+08:00"
    }
   ],
   "baseline_at": "2026-11-27",
@@ -193,7 +193,7 @@
    "attempted": 11,
    "succeeded": 9,
    "success_rate": 81.8,
-   "at": "2026-12-16T01:35:21+08:00"
+   "at": "2026-12-16T18:37:19+08:00"
   }
  },
  "jobs": [
@@ -441,30 +441,6 @@
    "status": "active"
   },
   {
-   "id": "7f37ded3baf5",
-   "title": "部门行政",
-   "firm": "立信",
-   "firm_id": "bdo",
-   "city": "深圳",
-   "province": "广东",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "2026-12-09",
-   "url": "https://bdochina.zhiye.com/jobs/detail?jobAdId=35681828-df40-425c-a50c-6d38ac6b49bf",
-   "summary": "负责部门日常行政事务，为部门员工提供服务支持，做好信息的上传下达； 2. 负责来访客户对接、会务安排与接待工作； 3. 安排外勤事宜，按需外出办事、接送等； 4. 协助部门开展培训…",
-   "responsibilities": "1. 负责部门日常行政事务，为部门员工提供服务支持，做好信息的上传下达；\n2. 负责来访客户对接、会务安排与接待工作；\n3. 安排外勤事宜，按需外出办事、接送等；\n4. 协助部门开展培训，考勤，人员上岗，团队建设等人事类相关工作。\n5. 完成领导安排的其他临时性工作，保障部门运转顺畅。",
-   "requirements": "1. 本科及以上学历，专业不限；\n2. 拥有 3 年及以上行政综合相关岗位工作经验优先；\n3. 持有 C 类驾驶证，驾驶技术熟练；\n4. 熟练操作 Office 等各类办公软件；\n5. 性格外向开朗，善于沟通接待、待人得体，工作细致严谨、条理清晰，执行力强，具备良好的服务意识与应变能力。",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
    "id": "955177678863",
    "title": "客户运营主管(J11772)",
    "firm": "天职国际",
@@ -630,30 +606,6 @@
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-16",
-   "status": "active"
-  },
-  {
-   "id": "ba38dd0a3b8d",
-   "title": "工程财务审计经理(J11567)",
-   "firm": "中汇",
-   "firm_id": "zhcpa",
-   "city": "杭州",
-   "province": "浙江",
-   "category": "工程造价",
-   "certs": [
-    "CPA"
-   ],
-   "published_at": "2026-12-01",
-   "url": "https://zhcpa.zhiye.com/jobs/detail?jobAdId=a6c2a08e-52be-4a8e-8aec-5900ddb2c9f9",
-   "summary": "团队管理与建设：全面负责工程财务审计团队的日常管理、人员培养与绩效管控，搭建专业审计梯队，制定团队工作目标与考核标准，提升团队整体专业能力与作战效率。 2. 全流程审计统筹：统筹负…",
-   "responsibilities": "1. 团队管理与建设：全面负责工程财务审计团队的日常管理、人员培养与绩效管控，搭建专业审计梯队，制定团队工作目标与考核标准，提升团队整体专业能力与作战效率。\n2. 全流程审计统筹：统筹负责公司全周期工程项目财务审计工作，涵盖项目开工评审、工程跟踪财务审计、工程竣工财务决算审计、工程财务专项审计、项目绩效评价等全流程审计业务，把控审计质量与进度。\n3. 审计项目全链路管控：独立带队完成重大、复杂工程项目审计，制定审计方案、分配审计任务、把控审计关键节点，牵头开展现场审计、问题核查、证据固定，主导审计报告撰写、复核与汇报，推动审计发现问题的整改闭环。\n4. 风险防控与体系优化：深度识别工程项目全生命周期的财务风险、合规风险与管理漏洞，搭建并优化工程财务审计标准、流程与方法论，输出专业审计意见与管理优化建议，赋能公司工程项目合规运营与降本增效。\n5. 跨部门协同与沟通：对接公司工程、财务、项目、法务等多部门，以及外部审计机构、监管单位，高效推进审计工作落地，协调解决审计过程中的争议问题，维护良好的内外部协作关系。\n6. 专项审计与支持：承接公司交办的其他专项审计、舞弊调查、内控评估等工作，辅助部门负责人完成审计体系建设、年度审计计划制定、审计成果复盘等管理工作。",
-   "requirements": "1. 本科及以上学历，会计学、审计学、财务管理、工程造价等相关专业优先。\n2. 5 年以上工程财务审计相关工作经验，其中3 年以上团队管理经验，有带队完成大型工程项目审计全流程的成功案例。\n3. 精通工程项目全流程财务核算、审计方法、财税法规及工程造价相关知识，熟悉施工单位、房地产、项目建设单位的业务模式与财务特点。\n4. 持有注册会计师（CPA）、中级 / 高级会计师等专业资格证书者优先。",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14",
    "status": "active"
   },
   {
@@ -946,30 +898,6 @@
    "source_name": "容诚官方招聘门户（careers.rccpa.com.cn）",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
-   "status": "active"
-  },
-  {
-   "id": "1b9a88c15087",
-   "title": "【審計服務】科技風險暨電腦審計服務 - 顧問/ 資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台南",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Hsinchu-City-%E3%80%90%E5%AF%A9%E8%A8%88%E6%9C%8D%E5%8B%99%E3%80%91%E7%A7%91%E6%8A%80%E9%A2%A8%E9%9A%AA%E6%9A%A8%E9%9B%BB%E8%85%A6%E5%AF%A9%E8%A8%88%E6%9C%8D%E5%8B%99-%E9%A1%A7%E5%95%8F-%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-30078/1368597933/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\n安永科技風險/電腦審計服務顧問的主要工作為評估或管理資訊科技的風險，幫助企業從營運管理、法令遵循及財務報導表達允當性的角度，掌握資訊科技風險並採用適當的控管方式。\n\nJob Description\n\n電腦審計服務：協助會計師及審計團隊評估資訊環境對財務報表的影響，提供一般資訊環境控制查核、各營運循環之應用系統功能控制測試或資料驗證分析服務，以提升審計品質及效率。\n\n資訊風險評估：透過對於資訊環境中科技、流程、人員的分析及了解，評估資訊及資安風險控管的有效性，並提供適當之專業建議\n\n資訊內控建置：了解資訊環境的架構及營運，協助企業制定標準程序及控制制度，以達到風險管理目的。\n\n法令遵循評估：協助企業掌握法令要求，評估或輔導對於法令遵循要求的達成度，例如評估個人資料保護機制，以及資訊安全相關法規之要求。\n\n第三方管理及查核：協助企業對委外服務進行風險管理及控管機制的查核及輔導。\n\nJob Conditions\n\n科系不限，國內外大學學士（含）以上學歷。\n\n對結合資訊及會計領域有興趣者。\n\n有責任感，對交付品質會自我要求。\n\n溝通能力佳。\n\n具團隊合作精神、樂於分享。\n\n擁有內稽及資安相關證照為加分項，例如CISA, CIA, ISO27001\n\n如有上述相關工作經驗一年以上尤佳(如：審計、資訊、內控、稽核、財會)\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
    "status": "active"
   },
   {
@@ -1816,30 +1744,6 @@
    "status": "active"
   },
   {
-   "id": "7b367f259db3",
-   "title": "【ESG策略與永續發展諮詢服務】永續顧問/資深顧問 (新竹)",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Hsinchu-City-%E3%80%90ESG%E7%AD%96%E7%95%A5%E8%88%87%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E6%B0%B8%E7%BA%8C%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-%28%E6%96%B0%E7%AB%B9%29-30078/1368594133/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\nJob Description\n\n協助製作規劃提案、永續教育訓練簡報\n\n協助企業制定永續策略並優化現行永續管理組織與管理機制、建立永續文化\n\n協助企業制定ESG品牌策略並與相關事務連接\n\n協助客戶導入各項國際準則，包括：GRI、TCFD、SASB、RBA、SBTi、赤道原則、責任投資原則、責任保險原則、責任銀行原則、機構投資人盡責守則等\n\n協助企業建立永續供應鏈及相關ESG管理程序優化\n\n協助企業編撰永續報告書(ESG Report)\n\n其他工作事項：\n(1) 參與新服務開發\n(2) 利用新工具研發方法論，持續學習並創新、分享知識予團隊成員，同時優化服務效率與流程\n(3) 部門行政、行銷活動事務\n\n服務項目如下：\n(1) TCFD、SASB、碳策略分析 、CDP、永續供應鏈、TNFD、SROI、EcoVadis、人權盡職調查、PRI、PSI、PRB、DJSI、MSCI\n(2) 環境、能源及氣候相關ISO或管理系統、SBTi、內部碳定價\n(3) 永續服務：ESG報告書、永續教育訓練、永續委員會建立、外部董事會績效評估及其他永續發展策略服務\n\n協助針對非屬歷史性財務資訊進行查核或核閱之確信\n\n執行諮詢顧問專案。(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\nJob Conditions\n\n具團隊精神及良好溝通表達能力；對於永續發展/ESG議題有熱忱；主動積極、工作有效率且能獨立作業\n\n熟悉或有意願發展企業永續優化之相關內容\n\n熟悉或有意願發展企業相關的再生能源領域法規、趨勢研究\n\n良好的專案管理能力\n\n擅長資訊收集分析，具撰寫優質報告能力\n\n具以下經驗者尤佳：\n(1) 對氣候相關財務揭露、SBTi、碳及能資源管理、企業ESG風險管理、企業環境相關的財務影響評估、國際供應鏈採購或稽核實務等具備經驗、熱忱和敏銳度\n(2) 執行企業經營管理分析、市場分析、品牌策略、風險分析專案之經驗\n(3) 具TCFD、環境、能資源及氣候相關ISO或管理系統等相關證照\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
    "id": "23385dbf202e",
    "title": "【審計服務】數位鑑識會計_副組長/組長/副理",
    "firm": "安永",
@@ -2029,198 +1933,6 @@
    "source_name": "安永官方招聘站（careers.ey.com）",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "status": "active"
-  },
-  {
-   "id": "af50550f65be",
-   "title": "【諮詢服務】資深資安架構/技術顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E8%B3%87%E6%B7%B1%E8%B3%87%E5%AE%89%E6%9E%B6%E6%A7%8B%E6%8A%80%E8%A1%93%E9%A1%A7%E5%95%8F-11012/1368517733/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n本職缺包含資安架構設計以及資安技術檢測兩大主軸。歡迎你加入我們團隊一起推動/執行以下服務：\n\nJob Description\n\n了解企業所屬產業及商業策略，評估資安執行現況，協助企業擬訂最合適有效的資安架構及發展藍圖。\n\n應用資安技術框架，如NIST CSF, ISO 27002, MITRE D3FEND, NIST SP 800-53, CIS Controls，規劃企業資安架構。\n\n了解OSSTMM, OWASP Web/Mobile Testing Guide, 行動應用App基本資安檢測基準等滲透測試與資安檢測框架，執行滲透測試與行動應用App檢測服務。\n\n了解金融業作業實務與電腦系統資訊安全評估檢測作業，協助金融機構強化資安防護能量。\n\n了解實體安全、無線網路安全、IoT設備安全、系統安全、漏洞挖掘等資安知識與能力，執行紅隊演練服務。\n\n了解網路封包分析、Log分析、惡意程式分析、SIEM，協助客戶進行資安事件調查與應變。\n\nJob Conditions\n\n科系類別以資訊工程、資訊管理、電機工程、電子工程等學士學位以上，或其他相關領域畢業且具資訊專長或相關工作經驗者尤佳。\n\n了解資安相關技術風險，並且能與非資訊背景的人說明技術領域的議題。\n\n具備安全策略規劃、風險評估、流程及控制設計能力。\n\n具備絕佳的溝通、協調、關係建立的能力。\n\n高度的彈性、富有創造力、勇於接受挑戰。\n\n執行力強、具企圖心、以團隊任務為優先。\n\n抗壓力強，可配合加班與出差。\n\n能獨立作業、分析能力強、時間管理佳、能於期限內完成交付事項。\n\n具備四大會計師事務所顧問服務經驗者尤佳。\n\n具有下列經驗或證照尤佳\n(1) 具有Kali Linux, Metasploit Framework, Burp Suite或其他資安工具使用經驗。\n(2) 具備Cisco, EC Council, GIAC, Offensive Security等網路或資安證照，如：CCNA, CCNP, CEH, CISA, CISM, CISSP, ECIH, GCIH, GPEN, GWAPT, OSCP, OSWE等，或其他資安技術類同等證照。\n(3) 持有經濟部能力鑑定(iPAS)證書者優先面試!ISE\n\n關於安永\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "4515f8e00d33",
-   "title": "【諮詢服務】資訊安全策略與管理 - 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E7%AD%96%E7%95%A5%E8%88%87%E7%AE%A1%E7%90%86-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368508333/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\nJob Description\n\n提供企業資訊安全策略規劃與資訊營運融合之諮詢服務。\n\n提供人工智慧安全、零信任架構規劃與實施、供應鏈資安等新興科技顧問諮詢服務。\n\n各種管理制度導入服務，包含(ISO 27001 / BS 10012 / TPIPAS等)。\n\n提供企業資訊提升內部作業之資訊安全/個人資料控管相關諮詢服務。\n\n輔導企業資訊安全法規遵行，及其法規分析研究。\n\n提供企業網路安全檢視作業與網路架構設計規劃之諮詢服務。\n\nJob Conditions\n\n修習過資訊管理、資訊工程、商業及企業管理相關學程尤佳。\n\n熟悉Excel、PowerPoint、Project、Word軟體操作。\n\n具備良好溝通、簡報與報告撰寫能力，能與團隊成員及客戶保持良好關係。\n\n具備安全策略規劃、風險評估、流程及控制設計能力。\n\n瞭解資訊安全/隱私權相關法規。\n\n樂於分享專業知識與個人經驗。\n\n主動積極、執行力強、具企圖心、以團隊任務為優先。\n\n抗壓力強，可配合加班與出差。\n\n能獨立作業、分析能力強、時間管理佳、能於期限內完成交付事項。\n\n具備資訊安全或個人資料保護相關證照者尤佳。\n\n熟悉商務流程、內部控制、稽核作業者尤佳。\n\n熟悉網路及系統主機安全者尤佳。\n\n持有經濟部能力鑑定(iPAS)證書者優先面試!ISE\n\n關於安永\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "2d8c2fe28206",
-   "title": "【諮詢服務】供應鏈管理- 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E4%BE%9B%E6%87%89%E9%8F%88%E7%AE%A1%E7%90%86-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368556833/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\nJob Description\n\n擅長數據分析，解析與應用，提升數據應用的價值\n\n數據報表製作與彙整\n\n進行資料分析服務工具研究開發\n\n供應鏈規劃系統專案\n\nJob Conditions\n\n需透過數據，提出觀點與提案\n\n分析軟體的使用（數據交叉比對）\n\n可獨立解決問題，抗壓性強，樂於團隊合作\n\n具備分析思維，溝通能力強\n\n具下列任一經驗者尤佳：\n(1) 具有企業資源規劃系統的使用者經驗(如:SAP或Oracle)\n(2) 具有供應鏈規劃系統的使用者經驗(如:SAP APO或I2 SCP)\n(3) 具備高科技或半導體領域知識者\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "9aa68e79b6c9",
-   "title": "【諮詢服務】資安架構/技術顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E8%B3%87%E5%AE%89%E6%9E%B6%E6%A7%8B%E6%8A%80%E8%A1%93%E9%A1%A7%E5%95%8F-11012/1368513233/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n我們的職缺不僅涵蓋資安架構設計，也包括資安技術檢測。我們歡迎充滿熱情和創新的應屆畢業生加入我們的團隊，共同推動與執行以下服務：\n\nJob Description\n\n資安架構規劃與發展：協助企業規劃資安架構，制定未來發展藍圖。\n\n滲透測試與應用檢測：執行滲透測試、行動應用App檢測服務，並管理弱點掃描、源碼檢測等資安檢測服務，確保系統安全。\n\n紅隊演練：執行紅隊演練服務，模擬真實攻擊場景，提高企業防禦能力。\n\n資訊安全評估：針對金融相關行業的電腦系統進行資訊安全評估，提升安全防護。\n\n社交工程演練：協助進行釣魚範本設計、報表製作及資安演講等相關工作。\n\n資安事件調查與應變：協助客戶進行資安事件的調查與應變，提供專業的解決方案。\n\n資訊安全顧問輔導：提供資訊安全相關的顧問輔導服務。\n\nJob Conditions\n\n科系類別以資訊工程、資訊管理、電機工程、電子工程等學士學位以上，或其他相關領域畢業且具資訊專長或相關工作經驗者尤佳。\n\n對資安技術學習有興趣。\n\n對安全策略規劃、風險評估、流程及控制設計有興趣。\n\n積極溝通、協調、關係建立的能力。\n\n高度的彈性、富有創造力、勇於接受挑戰。\n\n執行力強、具企圖心、以團隊任務為優先。\n\n抗壓力強，可配合加班與出差。\n\n能獨立作業、分析能力強、時間管理佳、能於期限內完成交付事項。\n\n具有下列經驗或證照尤佳：(1) 具有Kali Linux, Metasploit Framework, Burp Suite或其他資安工具使用經驗。 (2)具備Cisco, EC Council, GIAC, Offensive Security等網路或資安證照，如：CCNA, CCNP, CEH, CISA, CISM, CISSP, ECIH, GCIH, GPEN, GWAPT, OSCP, OSWE等，或其他資安技術類同等證照。 (3) 持有經濟部能力鑑定(iPAS)證書者 優先面試!ISE\n\n關於安永\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "73e16439278b",
-   "title": "【諮詢服務】資安轉型與數位風險諮詢 - 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E8%B3%87%E5%AE%89%E8%BD%89%E5%9E%8B%E8%88%87%E6%95%B8%E4%BD%8D%E9%A2%A8%E9%9A%AA%E8%AB%AE%E8%A9%A2-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368503933/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n在安永，你將擁有全球級的視野與資源，並在包容開放的文化中，打造與你一樣獨特的職業生涯，更提供讓你成為「市場稀缺人才」的加速器。加入我們，你將直接與頂尖專家並肩作戰。透過扁平化的指導機制，你將迅速解鎖大型企業的運作核心，深入參與最關鍵的數位與資安轉型戰役。告別單一領域的限制，我們將協助你成為市場上最炙手可熱的科技策略人才。\n\nJob Description\n\n數位風險評估與新興科技諮詢 (Digital Risk Assessment & Emerging Tech Advisory)\n(1) 新興科技診斷： 針對客戶的數位轉型關鍵領域（涵蓋雲端架構 Cloud、人工智慧(AI/GenAI/Agentic AI)等業務），設計客製化訪談架構並執行深度風險盤點。\n(2) 風險差異分析： 識別新技術應用中的資安盲點與合規斷層（如雲端風險、人工智慧風險），並運用國際標準與AI治理框架，提出具體且可落地的強化建議。\n2. 資安轉型與治理標準化\n(1) 治理制度建立：透過新興科技的導入與應用建議，將碎片化的 IT 作業轉化為標準化的治理流程，奠定轉型基礎。\n(2) 流程自動化優化： 針對既有的資安運作流程進行優化 (Process Optimization)，開發自動化腳本或AI輔助工具，提升風險管理的效率與精準度。\n3. 專案交付與知識賦能\n(1) 建立次世代顧問工作模式：參與團隊內部AI賦能計畫，優化與訓練AI協作工具，將AI工具整合顧問日常作業，與團隊共同定義高效交付標準。\n(2) 技術資產建構： 負責將複雜的技術發現，轉化為決策層可閱讀的風險評估報告或轉型建議。主動追蹤市場前沿議題（如 AI 安全、流程智能化），並將研究成果內化為團隊知識與客戶建議，持續提升團隊諮詢量能。\n\nJob Conditions\n\n企業管理、資訊管理、資訊工程或相關科系學士/碩士學位。\n\n0-2 年相關經驗，具備資訊領域工作經驗或大型事務所實習經驗者尤佳。\n\n具備 ISO 20000、ISO 27001 LA、ISO 27017、ISO 27018、CCSK、AWS/Azure/GCP 雲端/AI相關證照尤佳。\n\n熟悉 ITIL、CSA CCM、NIST CSF…等概念。\n\n熟悉辦公室軟體之使用，如MS Office(Word, Excel及Power Point) ，具備 Python、SQL 或 RPA 概念佳。\n\n良好的時間管理能力，能適應高強度節奏與多工環境。\n\n具備良好的溝通協調能力，並能在團隊與企業間有效傳達工作進度。\n\n關於安永\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "4a628802883b",
-   "title": "【諮詢服務】數位化與新興科技諮詢 - Project Manager",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E6%95%B8%E4%BD%8D%E5%8C%96%E8%88%87%E6%96%B0%E8%88%88%E7%A7%91%E6%8A%80%E8%AB%AE%E8%A9%A2-Project-Manager-11012/1368527933/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n本職缺包含資安架構設計以及資安技術檢測兩大主軸。歡迎你加入我們團隊一起推動/執行以下服務：\n\n我們是 EY Mtel，專精於數位化解決方案。\n近期在台灣的成功案例有 PX Pay、HAPPY GO 等等，在 App、Website 等等數位應用領域均有多項專案正在推進。\nHighlights！\n☉ Experience in mobile/digital agency\n☉ Presentable and posses good communication skills\n☉ 5 years relevant working experience\nResponsibilities:\n☞ Responsible for day-to-day project management and serve as key person between client, multi-function teams and internal work counterparts\n☞ Presentable and possess good communication skills\n☞ Provide consultation and recommendations for the customers in different digital solutions\n☞ Must be detail-minded, efficient and able to work under pressure\n☞ Responsibilities include briefing, project management, time and cost control, market landscape analysis and understanding of client’s business and needs\n☞ Good team player who is at ease in a multi-cultural environment\nTo qualify for the role you must have:\n✓ A minimum of 2~3 years experience of account servicing / project management.\n\n✓ Experience in digital agency / consulting company will be an advantage\n\n✓ Holder of Project Management Professional (PMP) will be an advantage\n\n✓ Strong analytical, time management and people skills\n\nIf you have the following experience is preferred:\n\n✓ Software development experience\n\n✓ System analyst (SA) experience\n\n✓ Experience as a software development team leader\n\n✓ Information technology-related educational background\n\nWhat working at EY offers:\n☼ Support, coaching and feedback from some of the most engaging colleagues around\n☼ Opportunities to develop new skills and progress your career\n☼ The freedom and flexibility to handle your role in a way that’s right for you\nIf you can confidently demonstrate that you meet the criteria above, please contact us as soon as possible.\nJoin us in building a better working world.\n關於安永\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "346cbf59916b",
-   "title": "【諮詢服務】SAP FI/CO/PP/MM/SD - 顧問/ 資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91SAP-FICOPPMMSD-%E9%A1%A7%E5%95%8F-%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368533933/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\nJob Description\n\nAnalyze and translate client’s business requirements into system solutions and functional specifications.\n\nDeliver technology consulting projects, including design, development, implementation, integration, upgrade, and daily maintenance.\n\nAssist/Manage projects independently from the blueprint to go live by applying project management techniques as well as technical and business knowledge to ensure that high-quality results are obtained for all our clients.\n\nBe able to carry out product training for clients.\n\nEffectively communicate and collaborate with internal and client project teams to facilitate on-time delivery.\n\nWell knowledge of job position described SAP Function module\n\nJob Conditions\n\nExperience with SAP function modules for FI/CO/MM/SD/PP or knowledge of those modules is required.\n\nFunctional/technical proficiency in SAP applications-related work, including full lifecycle SAP implementations and solid consulting experience.\n\nRelevant experience with BI tools is a plus.\n\nTeam player with good communication, problem-solving, and analytical skills.\n\nWillingness to travel and support assigned projects.\n\n關於安永\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "febb65da006b",
-   "title": "【諮詢服務】SAP 開發工程師",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/%E5%8F%B0%E5%8C%97%E5%B8%82-%E3%80%90%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91SAP-%E9%96%8B%E7%99%BC%E5%B7%A5%E7%A8%8B%E5%B8%AB-11012/1368535933/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\nJob Description\n\n負責SAP導入客製開發工作(PCE、OP)\n\n其他主管交辦事項\n\nJob Conditions\n\n有SAP導入專案ABAP開發2年以上經驗\n\n具有團隊合作精神\n\n熟悉SAP ABAP開發實務(報表、表單、接口、增強程序等)尤佳\n\n熟悉SAP ERP任一模組尤佳\n\n關於安永\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
    "status": "active"
   },
   {
@@ -2437,174 +2149,6 @@
    "source_name": "安永官方招聘站（careers.ey.com）",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "status": "active"
-  },
-  {
-   "id": "2ae9838f31b0",
-   "title": "【ESG策略與永續發展諮詢服務】永續確信諮詢 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Taipei-City-%E3%80%90ESG%E7%AD%96%E7%95%A5%E8%88%87%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E6%B0%B8%E7%BA%8C%E7%A2%BA%E4%BF%A1%E8%AB%AE%E8%A9%A2-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368593433/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\nJob Description\n\n執行企業永續報告書確信服務\n\n執行企業溫室氣體確信服務\n\n協助企業導入永續資訊之管理內部控制制度\n\n協助企業導入永續揭露準則\n\n執行各項永續績效稽核確信(如氣候相關財務揭露、自然相關財務揭露、綠色存款、永續發展債券、永續金融原則等)\n\n各類協議程序及其他非屬歷史性財務資訊查核之執行\n\n部分報告書輔導諮詢以及溫室氣體盤查輔導諮詢專案\n\n執行確信諮詢顧問專案\n(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\nJob Conditions\n\n具團隊精神及良好溝通表達能力；對於永續發展/ESG 議題有熱忱；主動積極、工作有效率且能獨立作業\n\n熟悉或有意願發展企業永續優化之相關內容\n\n良好的專案管理能力\n\n具備以下企業永續服務與 ESG 相關經驗者將優先考慮：\n(1) 永續報告書或永續績效的第三方稽核經驗\n(2) 溫室氣體、氣候變遷或能源相關稽核經驗\n(3) 永續報告書的編製、發展及規劃經驗\n(4) 持有 ISO 14064-1、14067 訓練證明\n(5) 具備會計師事務所內控或審計經驗，或上市櫃公司稽核規劃與執行經驗。\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "318b27a7cfde",
-   "title": "【ESG策略與永續發展諮詢服務】永續顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Taipei-City-%E3%80%90ESG%E7%AD%96%E7%95%A5%E8%88%87%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E8%AB%AE%E8%A9%A2%E6%9C%8D%E5%8B%99%E3%80%91%E6%B0%B8%E7%BA%8C%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368593833/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\nJob Description\n\n協助製作規劃提案、永續教育訓練簡報\n\n協助企業制定永續策略並優化現行永續管理組織與管理機制、建立永續文化\n\n協助企業制定ESG品牌策略並與相關事務連接\n\n協助客戶導入各項國際準則，包括：GRI、TCFD、SASB、RBA、SBTi、赤道原則、責任投資原則、責任保險原則、責任銀行原則、機構投資人盡責守則等\n\n協助企業建立永續供應鏈及相關ESG管理程序優化\n\n協助企業編撰永續報告書(ESG Report)\n\n其他工作事項：\n(1) 參與新服務開發\n(2) 利用新工具研發方法論，持續學習並創新、分享知識予團隊成員，同時優化服務效率與流程\n(3) 部門行政、行銷活動事務\n\n服務項目如下：\n(1) TCFD、SASB、碳策略分析 、CDP、永續供應鏈、TNFD、SROI、EcoVadis、人權盡職調查、PRI、PSI、PRB、DJSI、MSCI\n(2) 環境、能源及氣候相關ISO或管理系統、SBTi、內部碳定價\n(3) 永續服務：ESG報告書、永續教育訓練、永續委員會建立、外部董事會績效評估及其他永續發展策略服務\n\n協助針對非屬歷史性財務資訊進行查核或核閱之確信\n\n執行諮詢顧問專案。(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\nJob Conditions\n\n具團隊精神及良好溝通表達能力；對於永續發展/ESG議題有熱忱；主動積極、工作有效率且能獨立作業\n\n熟悉或有意願發展企業永續優化之相關內容\n\n熟悉或有意願發展企業相關的再生能源領域法規、趨勢研究\n\n良好的專案管理能力\n\n擅長資訊收集分析，具撰寫優質報告能力\n\n具以下經驗者尤佳：\n(1) 對氣候相關財務揭露、SBTi、碳及能資源管理、企業ESG風險管理、企業環境相關的財務影響評估、國際供應鏈採購或稽核實務等具備經驗、熱忱和敏銳度\n(2) 執行企業經營管理分析、市場分析、品牌策略、風險分析專案之經驗\n(3) 具TCFD、環境、能資源及氣候相關ISO或管理系統等相關證照\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "7eae5004d75d",
-   "title": "【氣候變遷及永續發展/ ESG服務】永續準則組 - 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Taipei-City-%E3%80%90%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E5%8F%8A%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95-ESG%E6%9C%8D%E5%8B%99%E3%80%91%E6%B0%B8%E7%BA%8C%E6%BA%96%E5%89%87%E7%B5%84-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368583133/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\n安永氣候變遷與永續發展服務（CCaSS）是永續顧問業中最受信賴、最受尊敬且最具影響力的機構之一，在全球擁有超過4,400位、亞太地區超過1,400位、台灣超過100位專業諮詢顧問，專職氣候變遷與永續發展服務，是大中華地區會計師事務所中最全方位的永續發展諮詢團隊。作為我們團隊的一員，您將運用您的專業技能和經驗，為客戶提供安心的服務，同時讓公司、投資者和監管機構對業務關鍵資訊或流程的有效性充滿信心。\nEY氣候變遷、永續發展與ESG諮詢服務多次被獨立分析公司Verdantix評選為氣候變遷諮詢的「領導者」。我們被形容為「在提供氣候轉型策略方面的全球領導者」，並因為提供「全球一致的諮詢服務，並擁有強大的數位能力」而受到讚譽。\n在競爭對手持續增加投資與品牌影響力的壓力下，EY仍然保持了我們的領導地位和發展。我們對於持續投資於科技和人工智慧「EY.ai EYQ」的專注與承諾也得到了認可，同時，我們於市場領先的解決方案、工具和支持措施的發展也備受肯定。\nEY CCaSS與不同產業的參與者合作，深入探討各種永續性議題，致力於改善環境、社會和治理（ESG）表現，我們希望擴大專注於為客戶提供高價值、獨立且值得信賴的建議的專業團隊，協助他們過渡到更永續的經濟模式。我們的客戶涵蓋當今許多領先的全球企業、創新成長公司，以及政府機構等。\n企業氣候相關風險評估與分析，或企業環境、能源及氣候相關ISO或管理系統服務等，工作及學習內容包含企業ESG風險管理及相關風險財務影響評估等工作\nJob Description\n\n協助製作規劃提案、永續相關主題教育訓練簡報\n\n協助企業編撰永續/企業社會責任報告書(CSR/ESG Report)\n\n執行諮詢顧問專案。(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\nJob Conditions\n\n具團隊精神及良好溝通表達能力；對於永續發展/ESG議題有熱忱；主動積極、工作有效率且能獨立作業\n\n熟悉或有意願發展企業永續優化之相關內容\n\n熟悉或有意願發展企業相關的再生能源領域法規、趨勢研究\n\n良好的專案管理能力\n\n擅長資訊收集分析，具撰寫優質報告能力\n\n具以下經驗者尤佳：\n(1) 對氣候相關財務揭露、SBTi、碳及能資源管理、企業ESG風險管理、企業環境相關的財務影響評估、國際供應鏈採購或稽核實務等具備經驗、熱忱和敏銳度\n(2) 執行企業經營管理分析、市場分析、品牌策略、風險分析專案之經驗\n(3) 具TCFD、環境、能資源及氣候相關ISO或管理系統等相關證照\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "d37782724f70",
-   "title": "【氣候變遷及永續發展/ ESG服務】環境組 - 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Taipei-City-%E3%80%90%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E5%8F%8A%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95-ESG%E6%9C%8D%E5%8B%99%E3%80%91%E7%92%B0%E5%A2%83%E7%B5%84-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368580133/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\n安永氣候變遷與永續發展服務（CCaSS）是永續顧問業中最受信賴、最受尊敬且最具影響力的機構之一，在全球擁有超過4,400位、亞太地區超過1,400位、台灣超過100位專業諮詢顧問，專職氣候變遷與永續發展服務，是大中華地區會計師事務所中最全方位的永續發展諮詢團隊。作為我們團隊的一員，您將運用您的專業技能和經驗，為客戶提供安心的服務，同時讓公司、投資者和監管機構對業務關鍵資訊或流程的有效性充滿信心。\nEY氣候變遷、永續發展與ESG諮詢服務多次被獨立分析公司Verdantix評選為氣候變遷諮詢的「領導者」。我們被形容為「在提供氣候轉型策略方面的全球領導者」，並因為提供「全球一致的諮詢服務，並擁有強大的數位能力」而受到讚譽。\n在競爭對手持續增加投資與品牌影響力的壓力下，EY仍然保持了我們的領導地位和發展。我們對於持續投資於科技和人工智慧「EY.ai EYQ」的專注與承諾也得到了認可，同時，我們於市場領先的解決方案、工具和支持措施的發展也備受肯定。\nEY CCaSS與不同產業的參與者合作，深入探討各種永續性議題，致力於改善環境、社會和治理（ESG）表現，我們希望擴大專注於為客戶提供高價值、獨立且值得信賴的建議的專業團隊，協助他們過渡到更永續的經濟模式。我們的客戶涵蓋當今許多領先的全球企業、創新成長公司，以及政府機構等。\n企業氣候相關風險評估與分析，或企業環境、能源及氣候相關ISO或管理系統服務等，工作及學習內容包含企業ESG風險管理及相關風險財務影響評估等工作\nJob Description\n\n執行諮詢顧問專案。(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\nJob Conditions\n\n具團隊精神及良好溝通表達能力；對於永續發展/CSR議題有熱忱；主動積極、工作有效率且能獨立作業\n\n良好的工作效率與專案管理能力\n\n擅長資訊收集分析，具良好的簡報或報告撰寫能力\n\n具以下經驗者尤佳：\n(1) 對氣候相關財務揭露、SBTi、碳及能資源管理、企業ESG風險管理、企業環境相關的財務影響評估等具備經驗、熱忱和敏銳度\n(2) 執行企業經營管理分析、市場分析、風險分析專案之經驗\n(3) 具TCFD、環境、能資源及氣候相關ISO或管理系統等相關證照\n(4) 具企業產品生命週期評估、企業環境績效分析、物質流成本分析等經驗\n(5) 熟悉SimaPro操作\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "dc16e88c6a7f",
-   "title": "【氣候變遷及永續發展/ ESG服務】永續顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Taipei-City-%E3%80%90%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E5%8F%8A%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95-ESG%E6%9C%8D%E5%8B%99%E3%80%91%E6%B0%B8%E7%BA%8C%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368579433/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\n安永氣候變遷與永續發展服務（CCaSS）是永續顧問業中最受信賴、最受尊敬且最具影響力的機構之一，在全球擁有超過4,400位、亞太地區超過1,400位、台灣超過100位專業諮詢顧問，專職氣候變遷與永續發展服務，是大中華地區會計師事務所中最全方位的永續發展諮詢團隊。作為我們團隊的一員，您將運用您的專業技能和經驗，為客戶提供安心的服務，同時讓公司、投資者和監管機構對業務關鍵資訊或流程的有效性充滿信心。\nEY氣候變遷、永續發展與ESG諮詢服務多次被獨立分析公司Verdantix評選為氣候變遷諮詢的「領導者」。我們被形容為「在提供氣候轉型策略方面的全球領導者」，並因為提供「全球一致的諮詢服務，並擁有強大的數位能力」而受到讚譽。\n在競爭對手持續增加投資與品牌影響力的壓力下，EY仍然保持了我們的領導地位和發展。我們對於持續投資於科技和人工智慧「EY.ai EYQ」的專注與承諾也得到了認可，同時，我們於市場領先的解決方案、工具和支持措施的發展也備受肯定。\nEY CCaSS與不同產業的參與者合作，深入探討各種永續性議題，致力於改善環境、社會和治理（ESG）表現，我們希望擴大專注於為客戶提供高價值、獨立且值得信賴的建議的專業團隊，協助他們過渡到更永續的經濟模式。我們的客戶涵蓋當今許多領先的全球企業、創新成長公司，以及政府機構等。\n\nJob Description\n\n協助企業制定永續策略並優化現行永續管理組織與管理機制、建立永續文化\n\n協助企業制定ESG品牌策略並與相關事務連接 協助客戶導入各項國際準則，包括：TCFD、SASB、RBA、SBTi、赤道原則、責任投資原則、責任保險原則、責任銀行原則、機構投資人盡責守則等\n\n協助企業建立永續供應鏈及相關ESG管理程序優化\n\n協助企業編撰永續/企業社會責任報告書(CSR/ESG Report)\n\n執行諮詢顧問專案。(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\n其他工作事項：\n(1) 參與新服務開發\n(2) 利用新工具研發方法論，持續學習並創新、分享知識予團隊成員，同時優化服務效率與流程\n(3) 部門行政、行銷活動事務\n\n服務項目如下：\n(1) TCFD、SASB、碳策略分析 、SROI、LBG、PRI、PSI、PRB\n(2) 環境、能源及氣候相關ISO或管理系統、SBTi、內部碳定價\n(3) 永續服務：ESG/CSR報告書、CDP、DJSI及其他永續服務\n\nJob Conditions\n\n具團隊精神及良好溝通表達能力；對於永續發展/ESG議題有熱忱；主動積極、工作有效率且能獨立作業\n\n熟悉或有意願發展企業永續品牌相關作為\n\n熟悉或有意願發展企業永續優化之相關內容\n\n熟悉或有意願發展企業相關的再生能源領域法規、趨勢研究\n\n良好的專案管理能力\n\n擅長資訊收集分析，具撰寫優質報告能力\n\n具以下經驗者尤佳：\n(1) 對氣候相關財務揭露、SBTi、碳及能資源管理、企業ESG風險管理、企業環境相關的財務影響評估、國際供應鏈採購或稽核實務等具備經驗、熱忱和敏銳度\n(2) 執行企業經營管理分析、市場分析、品牌策略、風險分析專案之經驗\n(3) 具TCFD、環境、能資源及氣候相關ISO或管理系統等相關證照\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "c7d35fb8e0a0",
-   "title": "【氣候變遷及永續發展/ ESG服務】社會組 - 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Taipei-City-%E3%80%90%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E5%8F%8A%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95-ESG%E6%9C%8D%E5%8B%99%E3%80%91%E7%A4%BE%E6%9C%83%E7%B5%84-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368582233/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\n安永氣候變遷與永續發展服務（CCaSS）是永續顧問業中最受信賴、最受尊敬且最具影響力的機構之一，在全球擁有超過4,400位、亞太地區超過1,400位、台灣超過100位專業諮詢顧問，專職氣候變遷與永續發展服務，是大中華地區會計師事務所中最全方位的永續發展諮詢團隊。作為我們團隊的一員，您將運用您的專業技能和經驗，為客戶提供安心的服務，同時讓公司、投資者和監管機構對業務關鍵資訊或流程的有效性充滿信心。\nEY氣候變遷、永續發展與ESG諮詢服務多次被獨立分析公司Verdantix評選為氣候變遷諮詢的「領導者」。我們被形容為「在提供氣候轉型策略方面的全球領導者」，並因為提供「全球一致的諮詢服務，並擁有強大的數位能力」而受到讚譽。\n在競爭對手持續增加投資與品牌影響力的壓力下，EY仍然保持了我們的領導地位和發展。我們對於持續投資於科技和人工智慧「EY.ai EYQ」的專注與承諾也得到了認可，同時，我們於市場領先的解決方案、工具和支持措施的發展也備受肯定。\nEY CCaSS與不同產業的參與者合作，深入探討各種永續性議題，致力於改善環境、社會和治理（ESG）表現，我們希望擴大專注於為客戶提供高價值、獨立且值得信賴的建議的專業團隊，協助他們過渡到更永續的經濟模式。我們的客戶涵蓋當今許多領先的全球企業、創新成長公司，以及政府機構等。\n企業氣候相關風險評估與分析，或企業環境、能源及氣候相關ISO或管理系統服務等，工作及學習內容包含企業ESG風險管理及相關風險財務影響評估等工作\nJob Description\n\n執行諮詢顧問專案。(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\nJob Conditions\n\n對於永續及顧問產業具備熱忱\n\n具備良好的團隊合作、溝通表達及專案管理能力\n\n熟悉或有意願發展影響力衡量與管理、永續供應鏈管理、人權管理、利害關係人議合的解決方案\n\n擅長資訊收集分析，具備良好的簡報或報告撰寫能力\n\n具以下經驗者尤佳：\n(1) 具RBA、SA 8000、SROI、SDG Impact Standard等相關證照\n(2) 具供應鏈管理或供應商稽核經驗者\n(3) 具影響力衡量與管理、影響力投資相關經驗者\n(4) 具人權管理及風險減緩與補救實務經驗者\n(5) 具備豐富利害關係人議合及執行研究專案之經驗者\n(6) 具備企業年報、財務報表閱讀及分析能力者\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
-   "status": "active"
-  },
-  {
-   "id": "044ac3108cda",
-   "title": "【氣候變遷及永續發展/ ESG服務】金融組 - 顧問/資深顧問",
-   "firm": "安永",
-   "firm_id": "ey",
-   "city": "台北",
-   "province": "台湾",
-   "category": "其他",
-   "certs": [
-    "不限"
-   ],
-   "published_at": "",
-   "url": "https://careers.ey.com/ey/job/Taipei-City-%E3%80%90%E6%B0%A3%E5%80%99%E8%AE%8A%E9%81%B7%E5%8F%8A%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95-ESG%E6%9C%8D%E5%8B%99%E3%80%91%E9%87%91%E8%9E%8D%E7%B5%84-%E9%A1%A7%E5%95%8F%E8%B3%87%E6%B7%B1%E9%A1%A7%E5%95%8F-11012/1368581333/",
-   "summary": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入…",
-   "responsibilities": "在安永，您將有機會借助全球化的規模、全面性的支持、多元共融的文化及先進的技術來打造您的職場生涯，展示您的獨特個性，發揮個人極致潛力。您的獨特見解與專業洞察力，將使安永變得更好。加入安永，為自己打造卓越的職場經歷，並與所有優秀的安永人一起建設更美好的商業世界。\n\n安永氣候變遷與永續發展服務（CCaSS）是永續顧問業中最受信賴、最受尊敬且最具影響力的機構之一，在全球擁有超過4,400位、亞太地區超過1,400位、台灣超過100位專業諮詢顧問，專職氣候變遷與永續發展服務，是大中華地區會計師事務所中最全方位的永續發展諮詢團隊。作為我們團隊的一員，您將運用您的專業技能和經驗，為客戶提供安心的服務，同時讓公司、投資者和監管機構對業務關鍵資訊或流程的有效性充滿信心。\nEY氣候變遷、永續發展與ESG諮詢服務多次被獨立分析公司Verdantix評選為氣候變遷諮詢的「領導者」。我們被形容為「在提供氣候轉型策略方面的全球領導者」，並因為提供「全球一致的諮詢服務，並擁有強大的數位能力」而受到讚譽。\n在競爭對手持續增加投資與品牌影響力的壓力下，EY仍然保持了我們的領導地位和發展。我們對於持續投資於科技和人工智慧「EY.ai EYQ」的專注與承諾也得到了認可，同時，我們於市場領先的解決方案、工具和支持措施的發展也備受肯定。\nEY CCaSS與不同產業的參與者合作，深入探討各種永續性議題，致力於改善環境、社會和治理（ESG）表現，我們希望擴大專注於為客戶提供高價值、獨立且值得信賴的建議的專業團隊，協助他們過渡到更永續的經濟模式。我們的客戶涵蓋當今許多領先的全球企業、創新成長公司，以及政府機構等。\n企業氣候相關風險評估與分析，或企業環境、能源及氣候相關ISO或管理系統服務等，工作及學習內容包含企業ESG風險管理及相關風險財務影響評估等工作\nJob Description\n\n執行諮詢顧問專案。(資深顧問：應有能力了解和掌握客戶需求和期望，以專業和品質導向，領導團隊發展對應的工作與執行範疇)\n\n少量業務開發工作及對外活動規劃\n\n學習新專業領域並開發新服務\n\nJob Conditions\n\n具團隊精神及良好溝通表達能力\n\n對於永續發展/CSR議題有熱忱；主動積極、工作有效率且能獨立作業，或熟悉或有意願發展金融業之永續解決方案\n\n良好的工作效率與專案管理能力\n\n擅長資訊收集分析，具良好的簡報或報告撰寫能力\n\n具以下任一經驗者尤佳：\n(1) 對綠色金融、責任投資、企業社會責任等具備經驗、熱忱和敏銳度\n(2) 具金融相關產業或投資分析工作經驗\n\n關於安永\n\n安永的宗旨是致力建設更美好的商業世界。我們以創造客戶、利害關係人及社會各界的永續性成長為目標，並協助全球各地資本市場和經濟體建立信任和信心。\n以數據及科技為核心技術，安永全球的優質團隊涵蓋150多個國家的業務，透過審計服務建立客戶的信任，支持企業成長、轉型並達到營運目標。\n透過專業領域的服務－審計、諮詢、法律、稅務和策略與交易諮詢，安永的專業團隊提出更具啟發性的問題，為當前最迫切的挑戰，提出質疑，並推出嶄新的解決方案。\n安永致力於推廣多元化和公平性。",
-   "requirements": "",
-   "headcount": "",
-   "branch": "",
-   "employment_type": "社招",
-   "source_name": "安永官方招聘站（careers.ey.com）",
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-14",
    "status": "active"
   },
   {
