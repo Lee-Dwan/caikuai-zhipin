@@ -1,24 +1,24 @@
 # 采集报告
 
-- 采集时间：2026-12-16T18:37:19+08:00（北京时间）
-- 成功率：9/11（81.8%）
-- 在招岗位：1215 条；覆盖事务所：11 家；今日新增：4
+- 采集时间：2026-12-17T11:56:36+08:00（北京时间）
+- 成功率：8/11（72.7%）
+- 在招岗位：1214 条；覆盖事务所：11 家；今日新增：1
 
 ## 各数据源
 
 | 事务所 | 状态 | 条数 | 耗时(s) | 说明 |
 | --- | --- | --- | --- | --- |
-| 立信 | 成功 | 181 | 2.4 | - |
-| 大华 | 成功 | 66 | 3.4 | - |
+| 立信 | 成功 | 178 | 2.2 | - |
+| 大华 | 成功 | 66 | 1.8 | - |
 | 大信 | 成功 | 53 | 1.5 | - |
-| 安永 | 成功 | 67 | 71.6 | - |
-| 致同 | 成功 | 85 | 1.5 | - |
-| 容诚 | 失败 | 0 | 161.6 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x777414782870>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
-| 信永中和 | 成功 | 221 | 106.3 | - |
-| 天健 | 成功 | 92 | 1.7 | - |
-| 天职国际 | 成功 | 322 | 3.3 | - |
+| 安永 | 失败 | 0 | 83.5 | RuntimeError: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&locationsearch=China&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.ey.com', port=443) at 0x7c4b6abcf530>, 'Connection to careers.ey.com timed out. (connect timeout=25)')) |
+| 致同 | 成功 | 84 | 1.6 | - |
+| 容诚 | 失败 | 0 | 162.2 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7c4b6aa393d0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
+| 信永中和 | 成功 | 221 | 105.9 | - |
+| 天健 | 成功 | 92 | 2.5 | - |
+| 天职国际 | 成功 | 322 | 3.8 | - |
 | 中汇 | 成功 | 77 | 1.5 | - |
-| 中审众环 | 失败 | 0 | 83.8 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x777414ccd0d0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)')) |
+| 中审众环 | 失败 | 0 | 83.8 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7c4b6aac9220>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)')) |
 
 ## 未纳入自动采集
 

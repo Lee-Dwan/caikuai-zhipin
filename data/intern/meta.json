@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-16T18:40:24+08:00",
- "active_jobs": 246,
+ "generated_at": "2026-12-17T11:59:43+08:00",
+ "active_jobs": 245,
  "firm_count": 9,
- "today_new": 3,
+ "today_new": 0,
  "covered_firms": [
-  "致同",
-  "天职国际",
-  "中汇",
-  "立信",
-  "信永中和",
   "大华",
-  "天健",
   "中审众环",
-  "大信"
+  "信永中和",
+  "天健",
+  "大信",
+  "致同",
+  "中汇",
+  "天职国际",
+  "立信"
  ],
  "failed_firms": [
   {
    "firm_id": "zszh",
    "name": "中审众环",
-   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7eb98ae68290>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))"
+   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7a913dee0bc0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))"
   }
  ],
  "firms_status": [
@@ -29,7 +29,7 @@
    "count": 24,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "dahua",
@@ -38,7 +38,7 @@
    "count": 19,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "daxin",
@@ -47,7 +47,7 @@
    "count": 8,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "grantthornton",
@@ -56,7 +56,7 @@
    "count": 9,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "shinewing",
@@ -65,7 +65,7 @@
    "count": 67,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "tianjian",
@@ -74,7 +74,7 @@
    "count": 27,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "tzcpa",
@@ -83,7 +83,7 @@
    "count": 53,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "zhcpa",
@@ -92,16 +92,16 @@
    "count": 9,
    "error": "",
    "note": "",
-   "at": "2026-12-16T18:40:24+08:00"
+   "at": "2026-12-17T11:59:43+08:00"
   },
   {
    "firm_id": "zszh",
    "name": "中审众环",
    "status": "failed",
    "count": 0,
-   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7eb98ae68290>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
-   "note": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7eb98ae68290>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
-   "at": "2026-12-16T18:40:24+08:00"
+   "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7a913dee0bc0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
+   "note": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7a913dee0bc0>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)'))",
+   "at": "2026-12-17T11:59:43+08:00"
   }
  ],
  "source_policy": "仅收录会计师事务所/税务师事务所/资产评估机构官方公开招聘渠道发布的实习岗位；来源经核验，不收录收费实习与付费内推",
@@ -109,6 +109,6 @@
   "attempted": 9,
   "succeeded": 8,
   "success_rate": 88.9,
-  "at": "2026-12-16T18:40:24+08:00"
+  "at": "2026-12-17T11:59:43+08:00"
  }
 }
