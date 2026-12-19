@@ -1,24 +1,24 @@
 # 采集报告
 
-- 采集时间：2026-12-18T11:09:25+08:00（北京时间）
+- 采集时间：2026-12-19T11:04:18+08:00（北京时间）
 - 成功率：9/11（81.8%）
-- 在招岗位：1227 条；覆盖事务所：11 家；今日新增：1
+- 在招岗位：1222 条；覆盖事务所：11 家；今日新增：0
 
 ## 各数据源
 
 | 事务所 | 状态 | 条数 | 耗时(s) | 说明 |
 | --- | --- | --- | --- | --- |
-| 立信 | 成功 | 177 | 2.2 | - |
-| 大华 | 成功 | 66 | 1.9 | - |
-| 大信 | 成功 | 53 | 1.6 | - |
-| 安永 | 成功 | 81 | 74.4 | - |
-| 致同 | 成功 | 84 | 1.5 | - |
-| 容诚 | 失败 | 0 | 161.0 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7c1172277f20>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
-| 信永中和 | 成功 | 221 | 109.0 | - |
-| 天健 | 成功 | 92 | 1.5 | - |
-| 天职国际 | 成功 | 322 | 4.3 | - |
-| 中汇 | 成功 | 77 | 1.7 | - |
-| 中审众环 | 失败 | 0 | 84.4 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by ConnectTimeoutError(<HTTPSConnection(host='job.zszhcpa.cn', port=443) at 0x7c11730df110>, 'Connection to job.zszhcpa.cn timed out. (connect timeout=25)')) |
+| 立信 | 成功 | 176 | 2.7 | - |
+| 大华 | 成功 | 66 | 2.1 | - |
+| 大信 | 成功 | 53 | 1.5 | - |
+| 安永 | 成功 | 81 | 85.6 | - |
+| 致同 | 成功 | 84 | 1.4 | - |
+| 容诚 | 失败 | 0 | 159.5 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7f9146da81a0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
+| 信永中和 | 成功 | 221 | 104.2 | - |
+| 天健 | 成功 | 92 | 1.7 | - |
+| 天职国际 | 成功 | 322 | 4.9 | - |
+| 中汇 | 成功 | 77 | 1.4 | - |
+| 中审众环 | 失败 | 0 | 9.4 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError("HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused")) |
 
 ## 未纳入自动采集
 
