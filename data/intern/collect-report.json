@@ -1,12 +1,12 @@
 {
- "at": "2026-12-19T11:06:09+08:00",
+ "at": "2026-12-20T10:51:39+08:00",
  "attempted": 9,
  "succeeded": 8,
  "success_rate": 88.9,
  "stats": {
   "new": 0,
-  "updated": 2,
-  "unchanged": 214,
+  "updated": 1,
+  "unchanged": 215,
   "closed": 0,
   "reopened": 0
  },
