@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T10:51:39+08:00",
+ "at": "2026-12-21T11:06:44+08:00",
  "attempted": 9,
  "succeeded": 8,
  "success_rate": 88.9,
  "stats": {
   "new": 0,
-  "updated": 1,
+  "updated": 0,
   "unchanged": 215,
   "closed": 0,
   "reopened": 0
@@ -50,7 +50,7 @@
    "firm_id": "tianjian",
    "firm_name": "天健",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "error": ""
   },
   {
