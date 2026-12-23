@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-22T12:52:40+08:00",
+ "generated_at": "2026-12-23T12:03:24+08:00",
  "active_jobs": 246,
  "firm_count": 9,
- "today_new": 2,
+ "today_new": 0,
  "covered_firms": [
   "天健",
+  "中审众环",
   "信永中和",
   "天职国际",
-  "中汇",
-  "中审众环",
-  "大信",
   "致同",
+  "大华",
+  "大信",
   "立信",
-  "大华"
+  "中汇"
  ],
  "failed_firms": [
   {
@@ -29,7 +29,7 @@
    "count": 24,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "dahua",
@@ -38,7 +38,7 @@
    "count": 19,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "daxin",
@@ -47,7 +47,7 @@
    "count": 8,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "grantthornton",
@@ -56,7 +56,7 @@
    "count": 10,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "shinewing",
@@ -65,16 +65,16 @@
    "count": 67,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "tianjian",
    "name": "天健",
    "status": "ok",
-   "count": 27,
+   "count": 25,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "tzcpa",
@@ -83,7 +83,7 @@
    "count": 53,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "zhcpa",
@@ -92,7 +92,7 @@
    "count": 9,
    "error": "",
    "note": "",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   },
   {
    "firm_id": "zszh",
@@ -101,7 +101,7 @@
    "count": 0,
    "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError(\"HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
    "note": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError(\"HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-   "at": "2026-12-22T12:52:40+08:00"
+   "at": "2026-12-23T12:03:24+08:00"
   }
  ],
  "source_policy": "仅收录会计师事务所/税务师事务所/资产评估机构官方公开招聘渠道发布的实习岗位；来源经核验，不收录收费实习与付费内推",
@@ -109,6 +109,6 @@
   "attempted": 9,
   "succeeded": 8,
   "success_rate": 88.9,
-  "at": "2026-12-22T12:52:40+08:00"
+  "at": "2026-12-23T12:03:24+08:00"
  }
 }
