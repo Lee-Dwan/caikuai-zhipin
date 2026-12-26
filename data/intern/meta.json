@@ -1,20 +1,25 @@
 {
- "generated_at": "2026-12-25T11:53:10+08:00",
+ "generated_at": "2026-12-26T11:46:09+08:00",
  "active_jobs": 245,
  "firm_count": 9,
- "today_new": 1,
+ "today_new": 0,
  "covered_firms": [
-  "中审众环",
-  "致同",
-  "中汇",
-  "立信",
-  "天健",
   "大华",
+  "致同",
   "大信",
+  "天职国际",
   "信永中和",
-  "天职国际"
+  "立信",
+  "中审众环",
+  "中汇",
+  "天健"
  ],
  "failed_firms": [
+  {
+   "firm_id": "shinewing",
+   "name": "信永中和",
+   "error": "RuntimeError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
   {
    "firm_id": "zszh",
    "name": "中审众环",
@@ -29,7 +34,7 @@
    "count": 24,
    "error": "",
    "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "dahua",
@@ -38,7 +43,7 @@
    "count": 19,
    "error": "",
    "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "daxin",
@@ -47,7 +52,7 @@
    "count": 8,
    "error": "",
    "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "grantthornton",
@@ -56,25 +61,25 @@
    "count": 9,
    "error": "",
    "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "shinewing",
    "name": "信永中和",
-   "status": "ok",
-   "count": 67,
-   "error": "",
-   "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "status": "failed",
+   "count": 0,
+   "error": "RuntimeError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "note": "RuntimeError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "tianjian",
    "name": "天健",
    "status": "ok",
-   "count": 25,
+   "count": 26,
    "error": "",
    "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "tzcpa",
@@ -83,7 +88,7 @@
    "count": 53,
    "error": "",
    "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "zhcpa",
@@ -92,7 +97,7 @@
    "count": 10,
    "error": "",
    "note": "",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   },
   {
    "firm_id": "zszh",
@@ -101,14 +106,14 @@
    "count": 0,
    "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError(\"HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
    "note": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError(\"HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-   "at": "2026-12-25T11:53:10+08:00"
+   "at": "2026-12-26T11:46:09+08:00"
   }
  ],
  "source_policy": "仅收录会计师事务所/税务师事务所/资产评估机构官方公开招聘渠道发布的实习岗位；来源经核验，不收录收费实习与付费内推",
  "collection": {
   "attempted": 9,
-  "succeeded": 8,
-  "success_rate": 88.9,
-  "at": "2026-12-25T11:53:10+08:00"
+  "succeeded": 7,
+  "success_rate": 77.8,
+  "at": "2026-12-26T11:46:09+08:00"
  }
 }
