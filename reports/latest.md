@@ -1,24 +1,24 @@
 # 采集报告
 
-- 采集时间：2026-12-27T11:22:11+08:00（北京时间）
+- 采集时间：2026-12-28T11:53:42+08:00（北京时间）
 - 成功率：9/11（81.8%）
-- 在招岗位：1216 条；覆盖事务所：11 家；今日新增：1
+- 在招岗位：1215 条；覆盖事务所：11 家；今日新增：0
 
 ## 各数据源
 
 | 事务所 | 状态 | 条数 | 耗时(s) | 说明 |
 | --- | --- | --- | --- | --- |
 | 立信 | 成功 | 169 | 2.3 | - |
-| 大华 | 成功 | 66 | 1.8 | - |
-| 大信 | 成功 | 53 | 1.7 | - |
-| 安永 | 成功 | 80 | 81.6 | - |
+| 大华 | 成功 | 66 | 1.5 | - |
+| 大信 | 成功 | 53 | 1.5 | - |
+| 安永 | 成功 | 80 | 88.7 | - |
 | 致同 | 成功 | 83 | 1.6 | - |
-| 容诚 | 失败 | 0 | 161.2 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7f6d1ed7f170>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
-| 信永中和 | 成功 | 222 | 105.9 | - |
-| 天健 | 成功 | 93 | 1.6 | - |
-| 天职国际 | 成功 | 323 | 3.6 | - |
+| 容诚 | 失败 | 0 | 159.3 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7fabc44db320>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
+| 信永中和 | 成功 | 222 | 106.9 | - |
+| 天健 | 成功 | 93 | 1.5 | - |
+| 天职国际 | 成功 | 323 | 5.2 | - |
 | 中汇 | 成功 | 77 | 1.4 | - |
-| 中审众环 | 失败 | 0 | 10.1 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError("HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused")) |
+| 中审众环 | 失败 | 0 | 10.6 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError("HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused")) |
 
 ## 未纳入自动采集
 
