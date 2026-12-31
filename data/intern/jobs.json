@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T12:08:24+08:00",
-  "active_jobs": 246,
+  "generated_at": "2026-12-31T12:19:34+08:00",
+  "active_jobs": 248,
   "firm_count": 9,
-  "today_new": 0,
+  "today_new": 1,
   "covered_firms": [
+   "立信",
    "致同",
+   "信永中和",
+   "天健",
+   "天职国际",
    "大华",
    "大信",
-   "天健",
-   "信永中和",
-   "中汇",
-   "立信",
-   "天职国际",
-   "中审众环"
+   "中审众环",
+   "中汇"
   ],
   "failed_firms": [
    {
@@ -30,7 +30,7 @@
     "count": 25,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "dahua",
@@ -39,7 +39,7 @@
     "count": 19,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "daxin",
@@ -48,7 +48,7 @@
     "count": 8,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "grantthornton",
@@ -57,7 +57,7 @@
     "count": 9,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "shinewing",
@@ -66,25 +66,25 @@
     "count": 67,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "tianjian",
     "name": "天健",
     "status": "ok",
-    "count": 26,
+    "count": 20,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "tzcpa",
     "name": "天职国际",
     "status": "ok",
-    "count": 53,
+    "count": 50,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "zhcpa",
@@ -93,7 +93,7 @@
     "count": 10,
     "error": "",
     "note": "",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    },
    {
     "firm_id": "zszh",
@@ -102,7 +102,7 @@
     "count": 0,
     "error": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError(\"HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
     "note": "RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError(\"HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-    "at": "2026-12-30T12:08:24+08:00"
+    "at": "2026-12-31T12:19:34+08:00"
    }
   ],
   "source_policy": "仅收录会计师事务所/税务师事务所/资产评估机构官方公开招聘渠道发布的实习岗位；来源经核验，不收录收费实习与付费内推",
@@ -110,10 +110,100 @@
    "attempted": 9,
    "succeeded": 8,
    "success_rate": 88.9,
-   "at": "2026-12-30T12:08:24+08:00"
+   "at": "2026-12-31T12:19:34+08:00"
   }
  },
  "jobs": [
+  {
+   "id": "6263b2f5526f",
+   "title": "金融业务-IT审计或内控合规咨询方向实习培训生（非校招岗）",
+   "firm": "天健",
+   "firm_id": "tianjian",
+   "city": "北京",
+   "province": "北京",
+   "intern_type": "咨询实习",
+   "education": "专业：会计、审计、金融、经济",
+   "intern_start": "尽快到岗",
+   "duration": "约2个月",
+   "weekly_attendance": "未披露",
+   "salary": "未披露",
+   "housing": "未披露",
+   "published_at": "2026-12-31",
+   "deadline": "未披露",
+   "url": "https://zhaopin.pccpa.cn/hr/recruit/society/detail?jobId=20251119-114626035-42842984-19952392-6E731388",
+   "apply_email": "",
+   "summary": "协助开展金融机构信息科技审计或开展内部控制、合规管理、风险管理、内部审计等各类咨询服务； 2.参与项目投标、信息收集、访谈测试、工作底稿编制、报告编写等工作； 3.完成团队交办的其…",
+   "responsibilities": "1.协助开展金融机构信息科技审计或开展内部控制、合规管理、风险管理、内部审计等各类咨询服务；\n2.参与项目投标、信息收集、访谈测试、工作底稿编制、报告编写等工作；\n3.完成团队交办的其他事务;\n4.与客户保持良好的沟通。",
+   "requirements": "1.本岗位面向大三年级及以上在校大学生，要求高考分数上特控线、学业成绩优秀、英语四级通过；\n2.不限专业，计算机、信息管理、金融学、经济学、会计、审计或相关专业相关专业背景优先，持相关专业证书（CPA、ACCA、CIA、FRM、CFA）或通过部分考试者优先；\n3.具有事务所、金融机构内部同类实习经验或从业经验者优先;\n4.较强的学习意愿，学习能力强，较强的结构化思维和信息转化能力，熟练使用SQL、Python等语言，具备一定的数据处理能力优先；\n5.具备良好的沟通能力及团队合作精神，富有责任心和毅力，吃苦耐劳，适应高强度工作及经常性出差；\n6.要求1-2周内尽快到岗，并连续实习2个月以上。",
+   "headcount": "5",
+   "branch": "杭州总所",
+   "employment_type": "实习",
+   "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
+   "status": "active"
+  },
+  {
+   "id": "53e2e798b433",
+   "title": "金融审计实习培训生（非校招岗）",
+   "firm": "天健",
+   "firm_id": "tianjian",
+   "city": "北京",
+   "province": "北京",
+   "intern_type": "日常审计实习",
+   "education": "专业：金融、经济、财会",
+   "intern_start": "未披露",
+   "duration": "未披露",
+   "weekly_attendance": "未披露",
+   "salary": "未披露",
+   "housing": "未披露",
+   "published_at": "2026-12-31",
+   "deadline": "未披露",
+   "url": "https://zhaopin.pccpa.cn/hr/recruit/society/detail?jobId=20251014-163329523-92351520-06149292-E7930891",
+   "apply_email": "",
+   "summary": "在项目经理的指导下，参与金融相关审计业务； 2.主要从事函证、替代测试以及各类审计资料的整理与存档等辅助工作； 3.在项目经理的指导下及时完成交办的其他各项工作任务。",
+   "responsibilities": "1.在项目经理的指导下，参与金融相关审计业务；\n2.主要从事函证、替代测试以及各类审计资料的整理与存档等辅助工作；\n3.在项目经理的指导下及时完成交办的其他各项工作任务。",
+   "requirements": "1.本岗位面向大三年级及以上在校大学生，要求高考分数上特控线、学业成绩优秀，英语四级通过或口语优秀者优先考虑；\n2.不限专业，财会、金融、经济类相关专业背景优先，或CPA考过一定门数者优先；\n3.有过事务所相关实习经验的优先;\n4.较强的学习意愿，学习能力强，较强的结构化思维和信息转化能力；\n5.具备良好的沟通能力及团队合作精神，富有责任心和毅力，吃苦耐劳，适应高强度工作及经常性出差；\n6.项目地点位于北京/长春/厦门。",
+   "headcount": "5",
+   "branch": "杭州总所",
+   "employment_type": "实习",
+   "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
+   "status": "active"
+  },
+  {
+   "id": "7c988eb4edc6",
+   "title": "财务审计寒假实习生（非校招岗位）",
+   "firm": "天健",
+   "firm_id": "tianjian",
+   "city": "长沙",
+   "province": "湖南",
+   "intern_type": "寒暑假实习",
+   "education": "专业：会计、审计、财务、经济、财会",
+   "intern_start": "未披露",
+   "duration": "未披露",
+   "weekly_attendance": "未披露",
+   "salary": "未披露",
+   "housing": "未披露",
+   "published_at": "2026-12-31",
+   "deadline": "未披露",
+   "url": "https://zhaopin.pccpa.cn/hr/recruit/society/detail?jobId=20261228-092547928-45976221-56143188-53581746",
+   "apply_email": "",
+   "summary": "在项目经理的指导下，参与各类企业及上市公司IPO审计、年报审计工作； 2.编写审计底稿、参与审计报告编制、各类审计资料的整理与存档； 3.在项目经理的指导下，及时完成交办的其他各项…",
+   "responsibilities": "1.在项目经理的指导下，参与各类企业及上市公司IPO审计、年报审计工作；\n2.编写审计底稿、参与审计报告编制、各类审计资料的整理与存档；\n3.在项目经理的指导下，及时完成交办的其他各项工作任务。",
+   "requirements": "1.面向大三、大四或研一、研二的在校大学生，要求高考录取第一批次专业、学业成绩优秀，英语四级通过或口语优秀者优先考虑；\n2.会计学、财务管理、审计学、国际会计、信息系统审计等相关专业，辅修财会专业或有财务等相关专业基础的其他经济类专业或理工科专业；\n3.能熟练运用Excel、Word等Office办公软件；\n4.具备良好的沟通能力及团队合作精神，富有责任心和毅力，吃苦耐劳，适应高强度工作及经常性出差。",
+   "headcount": "100",
+   "branch": "湖南分所",
+   "employment_type": "实习",
+   "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
+   "status": "active"
+  },
   {
    "id": "0f51f8f52470",
    "title": "部门行政助理实习生",
@@ -140,8 +230,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -170,8 +260,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -200,8 +290,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -230,8 +320,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -260,8 +350,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -290,8 +380,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -320,8 +410,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -350,38 +440,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
-   "status": "active"
-  },
-  {
-   "id": "53e2e798b433",
-   "title": "金融审计实习培训生（非校招岗）",
-   "firm": "天健",
-   "firm_id": "tianjian",
-   "city": "北京",
-   "province": "北京",
-   "intern_type": "日常审计实习",
-   "education": "专业：金融、经济、财会",
-   "intern_start": "未披露",
-   "duration": "未披露",
-   "weekly_attendance": "未披露",
-   "salary": "未披露",
-   "housing": "未披露",
-   "published_at": "2026-12-07",
-   "deadline": "未披露",
-   "url": "https://zhaopin.pccpa.cn/hr/recruit/society/detail?jobId=20251014-163329523-92351520-06149292-E7930891",
-   "apply_email": "",
-   "summary": "在项目经理的指导下，参与金融相关审计业务； 2.主要从事函证、替代测试以及各类审计资料的整理与存档等辅助工作； 3.在项目经理的指导下及时完成交办的其他各项工作任务。",
-   "responsibilities": "1.在项目经理的指导下，参与金融相关审计业务；\n2.主要从事函证、替代测试以及各类审计资料的整理与存档等辅助工作；\n3.在项目经理的指导下及时完成交办的其他各项工作任务。",
-   "requirements": "1.本岗位面向大三年级及以上在校大学生，要求高考分数上特控线、学业成绩优秀，英语四级通过或口语优秀者优先考虑；\n2.不限专业，财会、金融、经济类相关专业背景优先，或CPA考过一定门数者优先；\n3.有过事务所相关实习经验的优先;\n4.较强的学习意愿，学习能力强，较强的结构化思维和信息转化能力；\n5.具备良好的沟通能力及团队合作精神，富有责任心和毅力，吃苦耐劳，适应高强度工作及经常性出差；\n6.项目地点位于北京/长春/厦门。",
-   "headcount": "50",
-   "branch": "杭州总所",
-   "employment_type": "实习",
-   "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -410,8 +470,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -470,8 +530,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -500,8 +560,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -530,8 +590,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -560,8 +620,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -590,8 +650,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -620,8 +680,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -650,8 +710,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -680,8 +740,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -710,8 +770,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -740,8 +800,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -770,8 +830,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -800,8 +860,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -830,8 +890,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -860,8 +920,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -890,8 +950,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -920,8 +980,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -950,8 +1010,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -980,8 +1040,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1010,8 +1070,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1040,8 +1100,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1070,8 +1130,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1100,8 +1160,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1130,8 +1190,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1160,8 +1220,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1190,8 +1250,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1220,8 +1280,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1250,8 +1310,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1280,8 +1340,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1310,8 +1370,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1340,8 +1400,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1370,8 +1430,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1400,8 +1460,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1430,8 +1490,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1460,8 +1520,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1490,8 +1550,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1520,8 +1580,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1550,8 +1610,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1580,8 +1640,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1610,8 +1670,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1640,8 +1700,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1670,8 +1730,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1700,8 +1760,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1730,8 +1790,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1760,8 +1820,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1790,8 +1850,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1820,8 +1880,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1850,8 +1910,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1880,8 +1940,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1910,8 +1970,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1940,8 +2000,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -1970,8 +2030,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2000,8 +2060,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2030,8 +2090,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2150,8 +2210,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2180,8 +2240,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2210,8 +2270,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2240,8 +2300,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2270,8 +2330,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2300,8 +2360,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2330,8 +2390,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2360,8 +2420,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2390,8 +2450,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2420,8 +2480,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2450,8 +2510,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2480,8 +2540,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2510,8 +2570,8 @@
    "employment_type": "实习",
    "source_name": "天职国际官方招聘门户（tzcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2540,8 +2600,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2570,8 +2630,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2600,8 +2660,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2930,8 +2990,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2960,8 +3020,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -2990,8 +3050,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3020,8 +3080,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3050,8 +3110,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3080,8 +3140,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3110,8 +3170,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3470,8 +3530,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3500,8 +3560,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3530,8 +3590,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3560,8 +3620,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3590,8 +3650,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3620,8 +3680,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3650,8 +3710,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3680,8 +3740,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3710,8 +3770,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3740,8 +3800,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3770,8 +3830,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3800,8 +3860,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3830,8 +3890,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3860,8 +3920,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3890,8 +3950,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3920,8 +3980,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3950,8 +4010,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -3980,8 +4040,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4010,8 +4070,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4040,8 +4100,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4070,8 +4130,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4280,8 +4340,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4310,8 +4370,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4340,8 +4400,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4370,8 +4430,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4400,8 +4460,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4430,8 +4490,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4460,8 +4520,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4490,8 +4550,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4520,8 +4580,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4550,8 +4610,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4580,8 +4640,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4610,8 +4670,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4640,8 +4700,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4670,8 +4730,8 @@
    "employment_type": "实习",
    "source_name": "大信官方招聘门户（daxincpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4700,8 +4760,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4730,8 +4790,8 @@
    "employment_type": "实习",
    "source_name": "天健官方招聘系统（zhaopin.pccpa.cn）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -4790,8 +4850,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5000,8 +5060,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5030,8 +5090,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5060,8 +5120,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5090,8 +5150,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5120,8 +5180,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5150,8 +5210,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5180,8 +5240,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5210,8 +5270,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5240,8 +5300,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5270,8 +5330,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5300,8 +5360,8 @@
    "employment_type": "实习",
    "source_name": "大华官方招聘门户（zhaopin.dahua-cpa.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5330,8 +5390,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5360,8 +5420,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5390,8 +5450,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5420,8 +5480,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5450,8 +5510,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5480,8 +5540,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5570,8 +5630,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5600,8 +5660,8 @@
    "employment_type": "实习",
    "source_name": "中汇官方招聘门户（zhcpa.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5630,8 +5690,8 @@
    "employment_type": "实习",
    "source_name": "立信官方招聘门户（bdochina.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5660,8 +5720,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5690,8 +5750,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5720,8 +5780,8 @@
    "employment_type": "实习",
    "source_name": "致同官方招聘门户（grantthornton.zhiye.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5750,8 +5810,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5780,8 +5840,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5810,8 +5870,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5840,8 +5900,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5870,8 +5930,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5900,8 +5960,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5930,8 +5990,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5960,8 +6020,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -5990,8 +6050,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6020,8 +6080,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6050,8 +6110,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6080,8 +6140,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6110,8 +6170,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6140,8 +6200,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6170,8 +6230,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6200,8 +6260,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6230,8 +6290,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6260,8 +6320,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6290,8 +6350,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6320,8 +6380,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6350,8 +6410,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6380,8 +6440,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6410,8 +6470,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6440,8 +6500,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6470,8 +6530,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6500,8 +6560,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6530,8 +6590,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6560,8 +6620,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6590,8 +6650,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6620,8 +6680,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6650,8 +6710,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6680,8 +6740,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6710,8 +6770,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6740,8 +6800,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6770,8 +6830,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6800,8 +6860,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6830,8 +6890,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6860,8 +6920,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6890,8 +6950,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6920,8 +6980,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6950,8 +7010,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -6980,8 +7040,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7010,8 +7070,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7040,8 +7100,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7070,8 +7130,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7100,8 +7160,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7130,8 +7190,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7160,8 +7220,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7190,8 +7250,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7220,8 +7280,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7250,8 +7310,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7280,8 +7340,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7310,8 +7370,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7340,8 +7400,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7370,8 +7430,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7400,8 +7460,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7430,8 +7490,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7460,8 +7520,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   },
   {
@@ -7490,8 +7550,8 @@
    "employment_type": "实习",
    "source_name": "信永中和官方招聘系统（job.shinewing.com）",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-30",
-   "verified_at": "2026-12-30T12:08:24+08:00",
+   "last_seen": "2026-12-31",
+   "verified_at": "2026-12-31T12:19:34+08:00",
    "status": "active"
   }
  ]
