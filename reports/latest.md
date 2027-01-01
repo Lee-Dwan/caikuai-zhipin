@@ -1,24 +1,24 @@
 # 采集报告
 
-- 采集时间：2026-12-31T12:17:43+08:00（北京时间）
+- 采集时间：2027-01-01T12:35:57+08:00（北京时间）
 - 成功率：9/11（81.8%）
-- 在招岗位：1214 条；覆盖事务所：11 家；今日新增：2
+- 在招岗位：1141 条；覆盖事务所：11 家；今日新增：3
 
 ## 各数据源
 
 | 事务所 | 状态 | 条数 | 耗时(s) | 说明 |
 | --- | --- | --- | --- | --- |
-| 立信 | 成功 | 168 | 2.3 | - |
-| 大华 | 成功 | 66 | 3.8 | - |
-| 大信 | 成功 | 53 | 1.7 | - |
-| 安永 | 成功 | 78 | 72.1 | - |
+| 立信 | 成功 | 168 | 2.4 | - |
+| 大华 | 成功 | 66 | 1.5 | - |
+| 大信 | 成功 | 53 | 1.6 | - |
+| 安永 | 成功 | 77 | 81.2 | - |
 | 致同 | 成功 | 83 | 1.7 | - |
-| 容诚 | 失败 | 0 | 159.8 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7f66a285b290>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
-| 信永中和 | 成功 | 222 | 109.9 | - |
-| 天健 | 成功 | 12 | 1.4 | - |
-| 天职国际 | 成功 | 324 | 3.9 | - |
-| 中汇 | 成功 | 78 | 1.8 | - |
-| 中审众环 | 失败 | 0 | 10.3 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError("HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused")) |
+| 容诚 | 失败 | 0 | 163.7 | RuntimeError: HTTPSConnectionPool(host='careers.rccpa.com.cn', port=443): Max retries exceeded with url: /eRecruit/recruit/position/getIndexPositions?type=2&titleSite= (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rccpa.com.cn', port=443) at 0x7f164bf703b0>, 'Connection to careers.rccpa.com.cn timed out. (connect timeout=25)')) |
+| 信永中和 | 成功 | 223 | 104.7 | - |
+| 天健 | 成功 | 18 | 2.1 | - |
+| 天职国际 | 成功 | 324 | 3.5 | - |
+| 中汇 | 成功 | 78 | 1.4 | - |
+| 中审众环 | 失败 | 0 | 11.1 | RuntimeError: HTTPSConnectionPool(host='job.zszhcpa.cn', port=443): Max retries exceeded with url: /api/Jobad/GetJobAdPageList (Caused by NewConnectionError("HTTPSConnection(host='job.zszhcpa.cn', port=443): Failed to establish a new connection: [Errno 111] Connection refused")) |
 
 ## 未纳入自动采集
 
